@@ -1,3 +1,0 @@
-Invoking command in '/home/wang/Desktop/lidar/ros2_ws/build/gtsam': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/wang/Desktop/lidar/ros2_ws/third_party/gtsam -DCMAKE_INSTALL_PREFIX=/home/wang/Desktop/lidar/ros2_ws/install/gtsam
-Invoked command in '/home/wang/Desktop/lidar/ros2_ws/build/gtsam' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/wang/Desktop/lidar/ros2_ws/third_party/gtsam -DCMAKE_INSTALL_PREFIX=/home/wang/Desktop/lidar/ros2_ws/install/gtsam
-Invoking command in '/home/wang/Desktop/lidar/ros2_ws/build/gtsam': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/wang/Desktop/lidar/ros2_ws/build/gtsam -- -j24 -l24

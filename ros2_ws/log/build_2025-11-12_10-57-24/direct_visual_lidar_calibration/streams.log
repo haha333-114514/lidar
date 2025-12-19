@@ -1,0 +1,312 @@
+[0.005s] Invoking command in '/home/wang/Desktop/lidar/ros2_ws/build/direct_visual_lidar_calibration': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration -DCMAKE_INSTALL_PREFIX=/home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration
+[0.041s] -- The C compiler identification is GNU 11.4.0
+[0.072s] -- The CXX compiler identification is GNU 11.4.0
+[0.076s] -- Detecting C compiler ABI info
+[0.114s] -- Detecting C compiler ABI info - done
+[0.118s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.118s] -- Detecting C compile features
+[0.118s] -- Detecting C compile features - done
+[0.120s] -- Detecting CXX compiler ABI info
+[0.167s] -- Detecting CXX compiler ABI info - done
+[0.171s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.171s] -- Detecting CXX compile features
+[0.172s] -- Detecting CXX compile features - done
+[0.172s] -- Found ament_cmake_auto: 1.3.12 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.251s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.340s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.342s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.345s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.350s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.357s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.375s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.376s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.422s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.436s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.458s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.463s] -- Looking for pthread.h
+[0.508s] -- Looking for pthread.h - found
+[0.508s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.554s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.554s] -- Found Threads: TRUE  
+[0.622s] -- Checking for module 'eigen3'
+[0.631s] --   Found eigen3, version 3.4.0
+[0.654s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[0.655s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.664s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.65.0") found components: system filesystem date_time iostreams serialization 
+[0.672s] -- Checking for module 'flann'
+[0.681s] --   Found flann, version 1.9.1
+[0.709s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+[0.709s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[0.728s] -- Found GLEW: /usr/lib/x86_64-linux-gnu/libGLEW.so  
+[0.730s] -- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so  found components: OpenGL GLX 
+[0.821s] -- Found MPI_C: /usr/lib/x86_64-linux-gnu/libmpi.so (found version "3.1") 
+[0.821s] -- Found MPI: TRUE (found version "3.1") found components: C 
+[0.822s] -- Found JsonCpp: /usr/lib/x86_64-linux-gnu/libjsoncpp.so (found suitable version "1.9.5", minimum required is "0.7.0") 
+[0.826s] -- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.11") 
+[0.835s] -- Found PNG: /usr/lib/x86_64-linux-gnu/libpng.so (found version "1.6.37") 
+[0.840s] -- Found Eigen3: /usr/include/eigen3 (found version "3.4.0") 
+[0.894s] -- Found X11: /usr/include   
+[0.894s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so
+[0.941s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so - found
+[0.941s] -- Looking for gethostbyname
+[0.986s] -- Looking for gethostbyname - found
+[0.986s] -- Looking for connect
+[1.028s] -- Looking for connect - found
+[1.028s] -- Looking for remove
+[1.069s] -- Looking for remove - found
+[1.069s] -- Looking for shmat
+[1.114s] -- Looking for shmat - found
+[1.114s] -- Looking for IceConnectionNumber in ICE
+[1.158s] -- Looking for IceConnectionNumber in ICE - found
+[1.211s] -- Found EXPAT: /usr/lib/x86_64-linux-gnu/libexpat.so (found version "2.4.7") 
+[1.212s] -- Found double-conversion: /usr/lib/x86_64-linux-gnu/libdouble-conversion.so  
+[1.214s] -- Found LZ4: /usr/lib/x86_64-linux-gnu/liblz4.so (found version "1.9.3") 
+[1.214s] -- Found LZMA: /usr/lib/x86_64-linux-gnu/liblzma.so (found version "5.2.5") 
+[1.220s] -- Found JPEG: /usr/lib/x86_64-linux-gnu/libjpeg.so (found version "80") 
+[1.222s] -- Found TIFF: /usr/lib/x86_64-linux-gnu/libtiff.so (found version "4.3.0")  
+[1.224s] -- Found Freetype: /usr/lib/x86_64-linux-gnu/libfreetype.so (found version "2.11.1") 
+[1.227s] -- Found utf8cpp: /usr/include/utf8cpp  
+[1.278s] -- Checking for module 'libusb-1.0'
+[1.287s] --   Found libusb-1.0, version 1.0.25
+[1.312s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[1.312s] -- Found OpenNI: /usr/lib/libOpenNI.so;libusb::libusb (found version "1.5.4.0") 
+[1.312s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.351s] -- Found OpenNI2: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb (found version "2.2.0.33") 
+[1.351s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[1.351s] [0m** WARNING ** io features related to pcap will be disabled[0m
+[1.437s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[1.442s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.446s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[1.522s] -- Found Qhull version 8.0.2
+[1.599s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.673s] -- looking for PCL_COMMON
+[1.673s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[1.673s] -- looking for PCL_KDTREE
+[1.673s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[1.674s] -- looking for PCL_OCTREE
+[1.674s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[1.674s] -- looking for PCL_SEARCH
+[1.674s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[1.674s] -- looking for PCL_SAMPLE_CONSENSUS
+[1.675s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[1.675s] -- looking for PCL_FILTERS
+[1.675s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[1.675s] -- looking for PCL_2D
+[1.675s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[1.675s] -- looking for PCL_GEOMETRY
+[1.675s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[1.675s] -- looking for PCL_IO
+[1.676s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[1.676s] -- looking for PCL_FEATURES
+[1.676s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[1.676s] -- looking for PCL_ML
+[1.677s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[1.677s] -- looking for PCL_SEGMENTATION
+[1.677s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[1.677s] -- looking for PCL_VISUALIZATION
+[1.678s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[1.678s] -- looking for PCL_SURFACE
+[1.678s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[1.678s] -- looking for PCL_REGISTRATION
+[1.679s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[1.679s] -- looking for PCL_KEYPOINTS
+[1.679s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[1.679s] -- looking for PCL_TRACKING
+[1.680s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[1.680s] -- looking for PCL_RECOGNITION
+[1.680s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[1.680s] -- looking for PCL_STEREO
+[1.681s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[1.681s] -- looking for PCL_APPS
+[1.681s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[1.681s] -- looking for PCL_IN_HAND_SCANNER
+[1.681s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[1.681s] -- looking for PCL_MODELER
+[1.682s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[1.682s] -- looking for PCL_POINT_CLOUD_EDITOR
+[1.682s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[1.682s] -- looking for PCL_OUTOFCORE
+[1.682s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[1.682s] -- looking for PCL_PEOPLE
+[1.683s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[1.683s] -- Found PCL: pcl_common;pcl_kdtree;pcl_octree;pcl_search;pcl_sample_consensus;pcl_filters;pcl_io;pcl_features;pcl_ml;pcl_segmentation;pcl_visualization;pcl_surface;pcl_registration;pcl_keypoints;pcl_tracking;pcl_recognition;pcl_stereo;pcl_apps;pcl_outofcore;pcl_people;Boost::system;Boost::filesystem;Boost::date_time;Boost::iostreams;Boost::serialization;/usr/lib/libOpenNI.so;libusb::libusb;/usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb;VTK::ChartsCore;VTK::CommonColor;VTK::CommonComputationalGeometry;VTK::CommonCore;VTK::CommonDataModel;VTK::CommonExecutionModel;VTK::CommonMath;VTK::CommonMisc;VTK::CommonTransforms;VTK::FiltersCore;VTK::FiltersExtraction;VTK::FiltersGeneral;VTK::FiltersGeometry;VTK::FiltersModeling;VTK::FiltersSources;VTK::ImagingCore;VTK::ImagingSources;VTK::InteractionImage;VTK::InteractionStyle;VTK::InteractionWidgets;VTK::IOCore;VTK::IOGeometry;VTK::IOImage;VTK::IOLegacy;VTK::IOPLY;VTK::RenderingAnnotation;VTK::RenderingCore;VTK::RenderingContext2D;VTK::RenderingLOD;VTK::RenderingFreeType;VTK::ViewsCore;VTK::ViewsContext2D;VTK::RenderingOpenGL2;VTK::GUISupportQt;FLANN::FLANN;QHULL::QHULL  
+[1.948s] -- Found AMD headers in: /usr/include/suitesparse
+[1.949s] -- Found AMD library: /usr/lib/x86_64-linux-gnu/libamd.so
+[1.949s] -- Found CAMD headers in: /usr/include/suitesparse
+[1.949s] -- Found CAMD library: /usr/lib/x86_64-linux-gnu/libcamd.so
+[1.949s] -- Found CCOLAMD headers in: /usr/include/suitesparse
+[1.949s] -- Found CCOLAMD library: /usr/lib/x86_64-linux-gnu/libccolamd.so
+[1.950s] -- Found CHOLMOD headers in: /usr/include/suitesparse
+[1.950s] -- Found CHOLMOD library: /usr/lib/x86_64-linux-gnu/libcholmod.so
+[1.950s] -- Found COLAMD headers in: /usr/include/suitesparse
+[1.950s] -- Found COLAMD library: /usr/lib/x86_64-linux-gnu/libcolamd.so
+[1.950s] -- Found SPQR headers in: /usr/include/suitesparse
+[1.950s] -- Found SPQR library: /usr/lib/x86_64-linux-gnu/libspqr.so
+[1.951s] -- Found Config headers in: /usr/include/suitesparse
+[1.951s] -- Found Config library: /usr/lib/x86_64-linux-gnu/libsuitesparseconfig.so
+[1.951s] -- Found Intel Thread Building Blocks (TBB) library (2021.5 / ). Assuming SuiteSparseQR was compiled with TBB.
+[1.951s] -- Looking for shm_open in rt
+[1.997s] -- Looking for shm_open in rt - found
+[1.997s] -- Adding librt to SuiteSparse_config libraries (required on Linux & Unix [not OSX] if SuiteSparse is compiled with timing).
+[1.999s] -- Could NOT find METIS (missing: METIS_INCLUDE_DIR METIS_LIBRARY) 
+[2.000s] -- Found SuiteSparse: /usr/include/suitesparse (found suitable version "5.10.1", minimum required is "5.10.1") found components: AMD CAMD CCOLAMD CHOLMOD COLAMD SPQR Config 
+[2.003s] -- Found required Ceres dependency: Eigen version 3.4.0 in /usr/share/eigen3/cmake
+[2.005s] -- Found required Ceres dependency: glog
+[2.006s] -- Found required Ceres dependency: gflags
+[2.006s] -- Found Ceres version: 2.2.0 installed in: /usr/local with components: [EigenSparse, SparseLinearAlgebraLibrary, LAPACK, SuiteSparse, SchurSpecializations]
+[2.007s] -- Found GTSAM: /usr/local/include  
+[2.009s] -- Found OpenCV: /usr (found version "4.5.4") 
+[2.013s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem program_options 
+[2.015s] -- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so   
+[2.180s] -- Found OpenMP_C: -fopenmp (found version "4.5") 
+[2.235s] -- Found OpenMP_CXX: -fopenmp (found version "4.5") 
+[2.235s] -- Found OpenMP: TRUE (found version "4.5")  
+[2.251s] [0mIn this package, headers install destination is set to `include` by ament_auto_package. It is recommended to install `include/direct_visual_lidar_calibration` instead and will be the default behavior of ament_auto_package from ROS 2 Kilted Kaiju. On distributions before Kilted, ament_auto_package behaves the same way when you use USE_SCOPED_HEADER_INSTALL_DIR option.[0m
+[2.253s] -- Configuring done
+[2.302s] -- Generating done
+[2.314s] -- Build files have been written to: /home/wang/Desktop/lidar/ros2_ws/build/direct_visual_lidar_calibration
+[2.324s] Invoked command in '/home/wang/Desktop/lidar/ros2_ws/build/direct_visual_lidar_calibration' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration -DCMAKE_INSTALL_PREFIX=/home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration
+[2.326s] Invoking command in '/home/wang/Desktop/lidar/ros2_ws/build/direct_visual_lidar_calibration': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/wang/Desktop/lidar/ros2_ws/build/direct_visual_lidar_calibration -- -j24 -l24
+[2.357s] [  3%] [32mBuilding CXX object CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/common/ivox.cpp.o[0m
+[2.357s] [  6%] [32mBuilding CXX object CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/common/cloud_covariance_estimation.cpp.o[0m
+[2.358s] [  9%] [32mBuilding CXX object CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/common/time_keeper.cpp.o[0m
+[2.358s] [ 12%] [32mBuilding CXX object CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/common/estimate_pose.cpp.o[0m
+[2.358s] [ 19%] [32mBuilding CXX object CMakeFiles/direct_visual_lidar_calibration.dir/src/camera/create_camera.cpp.o[0m
+[2.358s] [ 19%] [32mBuilding CXX object CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/common/estimate_fov.cpp.o[0m
+[2.358s] [ 22%] [32mBuilding CXX object CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/common/frame.cpp.o[0m
+[2.358s] [ 25%] [32mBuilding CXX object CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/common/visual_lidar_visualizer.cpp.o[0m
+[2.359s] [ 29%] [32mBuilding CXX object CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/common/frame_cpu.cpp.o[0m
+[2.359s] [ 32%] [32mBuilding CXX object CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/common/points_color_updater.cpp.o[0m
+[2.359s] [ 35%] [32mBuilding CXX object CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/preprocess/generate_lidar_image.cpp.o[0m
+[2.360s] [ 38%] [32mBuilding CXX object CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/calib/cost_calculator_nid.cpp.o[0m
+[2.360s] [ 41%] [32mBuilding CXX object CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/calib/view_culling.cpp.o[0m
+[2.360s] [ 45%] [32mBuilding CXX object CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp.o[0m
+[2.360s] [ 51%] [32mBuilding CXX object CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/preprocess/static_point_cloud_integrator.cpp.o[0m
+[2.360s] [ 51%] [32mBuilding CXX object CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/common/visual_lidar_data.cpp.o[0m
+[2.361s] [ 58%] [32mBuilding CXX object CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/preprocess/preprocess.cpp.o[0m
+[2.361s] [ 58%] [32mBuilding CXX object CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/calib/visual_camera_calibration.cpp.o[0m
+[2.362s] [ 58%] Built target ament_cmake_python_copy_direct_visual_lidar_calibration
+[2.565s] running egg_info
+[2.565s] creating direct_visual_lidar_calibration.egg-info
+[2.565s] writing direct_visual_lidar_calibration.egg-info/PKG-INFO
+[2.565s] writing dependency_links to direct_visual_lidar_calibration.egg-info/dependency_links.txt
+[2.565s] writing top-level names to direct_visual_lidar_calibration.egg-info/top_level.txt
+[2.565s] writing manifest file 'direct_visual_lidar_calibration.egg-info/SOURCES.txt'
+[2.567s] reading manifest file 'direct_visual_lidar_calibration.egg-info/SOURCES.txt'
+[2.568s] writing manifest file 'direct_visual_lidar_calibration.egg-info/SOURCES.txt'
+[2.599s] [ 58%] Built target ament_cmake_python_build_direct_visual_lidar_calibration_egg
+[6.527s] In file included from [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/include/vlcal/common/integrated_ct_icp_factor.hpp:96[m[K,
+[6.527s]                  from [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/include/vlcal/common/integrated_ct_gicp_factor.hpp:3[m[K,
+[6.527s]                  from [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp:11[m[K:
+[6.527s] [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/include/vlcal/common/integrated_ct_icp_factor_impl.hpp:[m[K In member function ‘[01m[Kvirtual boost::shared_ptr<gtsam::GaussianFactor> vlcal::IntegratedCT_ICPFactor_<TargetFrame, SourceFrame>::linearize(const gtsam::Values&) const[m[K’:
+[6.527s] [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/include/vlcal/common/integrated_ct_icp_factor_impl.hpp:150:10:[m[K [01;31m[Kerror: [m[Kcould not convert ‘[01m[Kfactor[m[K’ from ‘[01m[Kstd::shared_ptr<gtsam::HessianFactor>[m[K’ to ‘[01m[Kboost::shared_ptr<gtsam::GaussianFactor>[m[K’
+[6.527s]   150 |   return [01;31m[Kfactor[m[K;
+[6.527s]       |          [01;31m[K^~~~~~[m[K
+[6.528s]       |          [01;31m[K|[m[K
+[6.528s]       |          [01;31m[Kstd::shared_ptr<gtsam::HessianFactor>[m[K
+[6.666s] In file included from [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/include/vlcal/common/integrated_ct_gicp_factor.hpp:61[m[K,
+[6.667s]                  from [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp:11[m[K:
+[6.667s] [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/include/vlcal/common/integrated_ct_gicp_factor_impl.hpp:[m[K In member function ‘[01m[Kvirtual boost::shared_ptr<gtsam::GaussianFactor> vlcal::IntegratedCT_GICPFactor_<TargetFrame, SourceFrame>::linearize(const gtsam::Values&) const[m[K’:
+[6.667s] [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/include/vlcal/common/integrated_ct_gicp_factor_impl.hpp:141:10:[m[K [01;31m[Kerror: [m[Kcould not convert ‘[01m[Kfactor[m[K’ from ‘[01m[Kstd::shared_ptr<gtsam::HessianFactor>[m[K’ to ‘[01m[Kboost::shared_ptr<gtsam::GaussianFactor>[m[K’
+[6.667s]   141 |   return [01;31m[Kfactor[m[K;
+[6.667s]       |          [01;31m[K^~~~~~[m[K
+[6.667s]       |          [01;31m[K|[m[K
+[6.667s]       |          [01;31m[Kstd::shared_ptr<gtsam::HessianFactor>[m[K
+[7.082s] In file included from [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/include/vlcal/common/integrated_ct_icp_factor.hpp:96[m[K,
+[7.082s]                  from [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/include/vlcal/common/integrated_ct_gicp_factor.hpp:3[m[K,
+[7.082s]                  from [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp:11[m[K:
+[7.082s] /home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/include/vlcal/common/integrated_ct_icp_factor.hpp: In instantiation of ‘[01m[Kclass vlcal::IntegratedCT_ICPFactor_<vlcal::iVox, vlcal::Frame>[m[K’:
+[7.082s] [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/include/vlcal/common/integrated_ct_gicp_factor.hpp:13:7:[m[K   required from ‘[01m[Kclass vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame>[m[K’
+[7.082s] [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp:88:9:[m[K   required from here
+[7.082s] [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/include/vlcal/common/integrated_ct_icp_factor_impl.hpp:97:42:[m[K [01;31m[Kerror: [m[Kinvalid covariant return type for ‘[01m[Kboost::shared_ptr<gtsam::GaussianFactor> vlcal::IntegratedCT_ICPFactor_<TargetFrame, SourceFrame>::linearize(const gtsam::Values&) const [with TargetFrame = vlcal::iVox; SourceFrame = vlcal::Frame][m[K’
+[7.082s]    97 | boost::shared_ptr<gtsam::GaussianFactor> [01;31m[KIntegratedCT_ICPFactor_<TargetFrame, SourceFrame>[m[K::linearize(const gtsam::Values& values) const {
+[7.082s]       |                                          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[7.082s] In file included from [01m[K/usr/local/include/gtsam/slam/BetweenFactor.h:22[m[K,
+[7.082s]                  from [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp:3[m[K:
+[7.082s] [01m[K/usr/local/include/gtsam/nonlinear/NonlinearFactor.h:146:3:[m[K [01;36m[Knote: [m[Koverridden function is ‘[01m[Kvirtual std::shared_ptr<gtsam::GaussianFactor> gtsam::NonlinearFactor::linearize(const gtsam::Values&) const[m[K’
+[7.082s]   146 |   [01;36m[Klinearize[m[K(const Values& c) const = 0;
+[7.082s]       |   [01;36m[K^~~~~~~~~[m[K
+[7.289s] In file included from [01m[K/usr/local/include/gtsam/inference/MetisIndex.h:21[m[K,
+[7.289s]                  from [01m[K/usr/local/include/gtsam/inference/Ordering.h:25[m[K,
+[7.289s]                  from [01m[K/usr/local/include/gtsam/linear/VectorValues.h:21[m[K,
+[7.289s]                  from [01m[K/usr/local/include/gtsam/hybrid/HybridValues.h:23[m[K,
+[7.289s]                  from [01m[K/usr/local/include/gtsam/nonlinear/NonlinearFactor.h:25[m[K,
+[7.289s]                  from [01m[K/usr/local/include/gtsam/slam/BetweenFactor.h:22[m[K,
+[7.289s]                  from [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp:3[m[K:
+[7.290s] /usr/local/include/gtsam/inference/FactorGraph.h: In instantiation of ‘[01m[Kvoid gtsam::FactorGraph<FACTOR>::add(const FACTOR_OR_CONTAINER&) [with FACTOR_OR_CONTAINER = boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >; FACTOR = gtsam::NonlinearFactor][m[K’:
+[7.290s] [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp:89:12:[m[K   required from here
+[7.290s] [01m[K/usr/local/include/gtsam/inference/FactorGraph.h:242:14:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kgtsam::FactorGraph<gtsam::NonlinearFactor>::push_back(const boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >&)[m[K’
+[7.290s]   242 |     [01;31m[Kpush_back(factorOrContainer)[m[K;
+[7.290s]       |     [01;31m[K~~~~~~~~~^~~~~~~~~~~~~~~~~~~[m[K
+[7.290s] [01m[K/usr/local/include/gtsam/inference/FactorGraph.h:147:28:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class DERIVEDFACTOR> gtsam::FactorGraph<FACTOR>::IsDerived<DERIVEDFACTOR> gtsam::FactorGraph<FACTOR>::push_back(std::shared_ptr<_Yp>) [with DERIVEDFACTOR = DERIVEDFACTOR; FACTOR = gtsam::NonlinearFactor][m[K’
+[7.290s]   147 |   IsDerived<DERIVEDFACTOR> [01;36m[Kpush_back[m[K(std::shared_ptr<DERIVEDFACTOR> factor) {
+[7.290s]       |                            [01;36m[K^~~~~~~~~[m[K
+[7.290s] [01m[K/usr/local/include/gtsam/inference/FactorGraph.h:147:28:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[7.290s] [01m[K/usr/local/include/gtsam/inference/FactorGraph.h:242:14:[m[K [01;36m[Knote: [m[K  ‘[01m[Kboost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >[m[K’ is not derived from ‘[01m[Kstd::shared_ptr<_Tp>[m[K’
+[7.290s]   242 |     [01;36m[Kpush_back(factorOrContainer)[m[K;
+[7.290s]       |     [01;36m[K~~~~~~~~~^~~~~~~~~~~~~~~~~~~[m[K
+[7.290s] [01m[K/usr/local/include/gtsam/inference/FactorGraph.h:164:28:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class DERIVEDFACTOR> gtsam::FactorGraph<FACTOR>::IsDerived<DERIVEDFACTOR> gtsam::FactorGraph<FACTOR>::push_back(const DERIVEDFACTOR&) [with DERIVEDFACTOR = DERIVEDFACTOR; FACTOR = gtsam::NonlinearFactor][m[K’
+[7.290s]   164 |   IsDerived<DERIVEDFACTOR> [01;36m[Kpush_back[m[K(const DERIVEDFACTOR& factor) {
+[7.290s]       |                            [01;36m[K^~~~~~~~~[m[K
+[7.290s] [01m[K/usr/local/include/gtsam/inference/FactorGraph.h:164:28:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[7.290s] /usr/local/include/gtsam/inference/FactorGraph.h: In substitution of ‘[01m[Ktemplate<class FACTOR> template<class DERIVEDFACTOR> using IsDerived = typename std::enable_if<std::is_base_of<_Tp, _Up>::value>::type [with DERIVEDFACTOR = boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >; FACTOR = gtsam::NonlinearFactor][m[K’:
+[7.290s] [01m[K/usr/local/include/gtsam/inference/FactorGraph.h:164:28:[m[K   required by substitution of ‘[01m[Ktemplate<class DERIVEDFACTOR> gtsam::FactorGraph<gtsam::NonlinearFactor>::IsDerived<DERIVEDFACTOR> gtsam::FactorGraph<gtsam::NonlinearFactor>::push_back<DERIVEDFACTOR>(const DERIVEDFACTOR&) [with DERIVEDFACTOR = boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >][m[K’
+[7.290s] [01m[K/usr/local/include/gtsam/inference/FactorGraph.h:242:14:[m[K   required from ‘[01m[Kvoid gtsam::FactorGraph<FACTOR>::add(const FACTOR_OR_CONTAINER&) [with FACTOR_OR_CONTAINER = boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >; FACTOR = gtsam::NonlinearFactor][m[K’
+[7.290s] [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp:89:12:[m[K   required from here
+[7.291s] [01m[K/usr/local/include/gtsam/inference/FactorGraph.h:74:9:[m[K [01;31m[Kerror: [m[Kno type named ‘[01m[Ktype[m[K’ in ‘[01m[Kstruct std::enable_if<false, void>[m[K’
+[7.291s]    74 |   using [01;31m[KIsDerived[m[K = typename std::enable_if<
+[7.291s]       |         [01;31m[K^~~~~~~~~[m[K
+[7.291s] /usr/local/include/gtsam/inference/FactorGraph.h: In instantiation of ‘[01m[Kvoid gtsam::FactorGraph<FACTOR>::add(const FACTOR_OR_CONTAINER&) [with FACTOR_OR_CONTAINER = boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >; FACTOR = gtsam::NonlinearFactor][m[K’:
+[7.291s] [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp:89:12:[m[K   required from here
+[7.291s] [01m[K/usr/local/include/gtsam/inference/FactorGraph.h:205:35:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class ITERATOR> gtsam::FactorGraph<FACTOR>::HasDerivedElementType<ITERATOR> gtsam::FactorGraph<FACTOR>::push_back(ITERATOR, ITERATOR) [with ITERATOR = ITERATOR; FACTOR = gtsam::NonlinearFactor][m[K’
+[7.291s]   205 |   HasDerivedElementType<ITERATOR> [01;36m[Kpush_back[m[K(ITERATOR firstFactor,
+[7.291s]       |                                   [01;36m[K^~~~~~~~~[m[K
+[7.291s] [01m[K/usr/local/include/gtsam/inference/FactorGraph.h:205:35:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[7.291s] [01m[K/usr/local/include/gtsam/inference/FactorGraph.h:242:14:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 1 provided
+[7.291s]   242 |     [01;36m[Kpush_back(factorOrContainer)[m[K;
+[7.291s]       |     [01;36m[K~~~~~~~~~^~~~~~~~~~~~~~~~~~~[m[K
+[7.291s] [01m[K/usr/local/include/gtsam/inference/FactorGraph.h:212:33:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class ITERATOR> gtsam::FactorGraph<FACTOR>::HasDerivedValueType<ITERATOR> gtsam::FactorGraph<FACTOR>::push_back(ITERATOR, ITERATOR) [with ITERATOR = ITERATOR; FACTOR = gtsam::NonlinearFactor][m[K’
+[7.291s]   212 |   HasDerivedValueType<ITERATOR> [01;36m[Kpush_back[m[K(ITERATOR firstFactor,
+[7.291s]       |                                 [01;36m[K^~~~~~~~~[m[K
+[7.291s] [01m[K/usr/local/include/gtsam/inference/FactorGraph.h:212:33:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[7.291s] [01m[K/usr/local/include/gtsam/inference/FactorGraph.h:242:14:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 1 provided
+[7.291s]   242 |     [01;36m[Kpush_back(factorOrContainer)[m[K;
+[7.291s]       |     [01;36m[K~~~~~~~~~^~~~~~~~~~~~~~~~~~~[m[K
+[7.292s] [01m[K/usr/local/include/gtsam/inference/FactorGraph.h:226:36:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class CONTAINER> gtsam::FactorGraph<FACTOR>::HasDerivedElementType<ITERATOR> gtsam::FactorGraph<FACTOR>::push_back(const CONTAINER&) [with CONTAINER = CONTAINER; FACTOR = gtsam::NonlinearFactor][m[K’
+[7.292s]   226 |   HasDerivedElementType<CONTAINER> [01;36m[Kpush_back[m[K(const CONTAINER& container) {
+[7.292s]       |                                    [01;36m[K^~~~~~~~~[m[K
+[7.292s] [01m[K/usr/local/include/gtsam/inference/FactorGraph.h:226:36:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[7.292s] /usr/local/include/gtsam/inference/FactorGraph.h: In substitution of ‘[01m[Ktemplate<class FACTOR> template<class T> using HasDerivedElementType = typename std::enable_if<std::is_base_of<FACTOR, typename T::value_type::element_type>::value>::type [with T = boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >; FACTOR = gtsam::NonlinearFactor][m[K’:
+[7.292s] [01m[K/usr/local/include/gtsam/inference/FactorGraph.h:226:36:[m[K   required by substitution of ‘[01m[Ktemplate<class CONTAINER> gtsam::FactorGraph<gtsam::NonlinearFactor>::HasDerivedElementType<T> gtsam::FactorGraph<gtsam::NonlinearFactor>::push_back<CONTAINER>(const CONTAINER&) [with CONTAINER = boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >][m[K’
+[7.292s] [01m[K/usr/local/include/gtsam/inference/FactorGraph.h:242:14:[m[K   required from ‘[01m[Kvoid gtsam::FactorGraph<FACTOR>::add(const FACTOR_OR_CONTAINER&) [with FACTOR_OR_CONTAINER = boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >; FACTOR = gtsam::NonlinearFactor][m[K’
+[7.292s] [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp:89:12:[m[K   required from here
+[7.292s] [01m[K/usr/local/include/gtsam/inference/FactorGraph.h:84:9:[m[K [01;31m[Kerror: [m[Kno type named ‘[01m[Kvalue_type[m[K’ in ‘[01m[Kclass boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >[m[K’
+[7.292s]    84 |   using [01;31m[KHasDerivedElementType[m[K = typename std::enable_if<std::is_base_of<
+[7.292s]       |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[7.292s] /usr/local/include/gtsam/inference/FactorGraph.h: In instantiation of ‘[01m[Kvoid gtsam::FactorGraph<FACTOR>::add(const FACTOR_OR_CONTAINER&) [with FACTOR_OR_CONTAINER = boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >; FACTOR = gtsam::NonlinearFactor][m[K’:
+[7.292s] [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp:89:12:[m[K   required from here
+[7.292s] [01m[K/usr/local/include/gtsam/inference/FactorGraph.h:232:34:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class CONTAINER> gtsam::FactorGraph<FACTOR>::HasDerivedValueType<ITERATOR> gtsam::FactorGraph<FACTOR>::push_back(const CONTAINER&) [with CONTAINER = CONTAINER; FACTOR = gtsam::NonlinearFactor][m[K’
+[7.292s]   232 |   HasDerivedValueType<CONTAINER> [01;36m[Kpush_back[m[K(const CONTAINER& container) {
+[7.292s]       |                                  [01;36m[K^~~~~~~~~[m[K
+[7.292s] [01m[K/usr/local/include/gtsam/inference/FactorGraph.h:232:34:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[7.293s] /usr/local/include/gtsam/inference/FactorGraph.h: In substitution of ‘[01m[Ktemplate<class FACTOR> template<class T> using HasDerivedValueType = typename std::enable_if<std::is_base_of<FACTOR, typename T::value_type>::value>::type [with T = boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >; FACTOR = gtsam::NonlinearFactor][m[K’:
+[7.293s] [01m[K/usr/local/include/gtsam/inference/FactorGraph.h:232:34:[m[K   required by substitution of ‘[01m[Ktemplate<class CONTAINER> gtsam::FactorGraph<gtsam::NonlinearFactor>::HasDerivedValueType<T> gtsam::FactorGraph<gtsam::NonlinearFactor>::push_back<CONTAINER>(const CONTAINER&) [with CONTAINER = boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >][m[K’
+[7.293s] [01m[K/usr/local/include/gtsam/inference/FactorGraph.h:242:14:[m[K   required from ‘[01m[Kvoid gtsam::FactorGraph<FACTOR>::add(const FACTOR_OR_CONTAINER&) [with FACTOR_OR_CONTAINER = boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >; FACTOR = gtsam::NonlinearFactor][m[K’
+[7.293s] [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp:89:12:[m[K   required from here
+[7.293s] [01m[K/usr/local/include/gtsam/inference/FactorGraph.h:79:9:[m[K [01;31m[Kerror: [m[Kno type named ‘[01m[Kvalue_type[m[K’ in ‘[01m[Kclass boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >[m[K’
+[7.293s]    79 |   using [01;31m[KHasDerivedValueType[m[K = typename std::enable_if<
+[7.293s]       |         [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[7.293s] /usr/local/include/gtsam/inference/FactorGraph.h: In instantiation of ‘[01m[Kvoid gtsam::FactorGraph<FACTOR>::add(const FACTOR_OR_CONTAINER&) [with FACTOR_OR_CONTAINER = boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >; FACTOR = gtsam::NonlinearFactor][m[K’:
+[7.293s] [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp:89:12:[m[K   required from here
+[7.293s] [01m[K/usr/local/include/gtsam/inference/FactorGraph.h:267:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class CLIQUE> typename std::enable_if<std::is_base_of<gtsam::FactorGraph<FACTOR>, typename CLIQUE::FactorGraphType>::value>::type gtsam::FactorGraph<FACTOR>::push_back(const gtsam::BayesTree<CLIQUE>&) [with CLIQUE = CLIQUE; FACTOR = gtsam::NonlinearFactor][m[K’
+[7.293s]   267 |   [01;36m[Kpush_back[m[K(const BayesTree<CLIQUE>& bayesTree) {
+[7.293s]       |   [01;36m[K^~~~~~~~~[m[K
+[7.293s] [01m[K/usr/local/include/gtsam/inference/FactorGraph.h:267:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[7.293s] [01m[K/usr/local/include/gtsam/inference/FactorGraph.h:242:14:[m[K [01;36m[Knote: [m[K  ‘[01m[Kconst boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >[m[K’ is not derived from ‘[01m[Kconst gtsam::BayesTree<CLIQUE>[m[K’
+[7.293s]   242 |     [01;36m[Kpush_back(factorOrContainer)[m[K;
+[7.293s]       |     [01;36m[K~~~~~~~~~^~~~~~~~~~~~~~~~~~~[m[K
+[9.610s] gmake[2]: *** [CMakeFiles/direct_visual_lidar_calibration.dir/build.make:272: CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp.o] Error 1
+[9.610s] gmake[2]: *** Waiting for unfinished jobs....
+[17.194s] gmake[1]: *** [CMakeFiles/Makefile2:152: CMakeFiles/direct_visual_lidar_calibration.dir/all] Error 2
+[17.194s] gmake: *** [Makefile:146: all] Error 2
+[17.196s] Invoked command in '/home/wang/Desktop/lidar/ros2_ws/build/direct_visual_lidar_calibration' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/wang/Desktop/lidar/ros2_ws/build/direct_visual_lidar_calibration -- -j24 -l24

@@ -1,0 +1,11 @@
+[  0%] Built target ament_cmake_python_copy_direct_visual_lidar_calibration
+[  3%] [32mBuilding CXX object CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/preprocess/preprocess.cpp.o[0m
+[  6%] [32mBuilding CXX object CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp.o[0m
+[  9%] [32mBuilding CXX object CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/calib/visual_camera_calibration.cpp.o[0m
+running egg_info
+writing direct_visual_lidar_calibration.egg-info/PKG-INFO
+writing dependency_links to direct_visual_lidar_calibration.egg-info/dependency_links.txt
+writing top-level names to direct_visual_lidar_calibration.egg-info/top_level.txt
+reading manifest file 'direct_visual_lidar_calibration.egg-info/SOURCES.txt'
+writing manifest file 'direct_visual_lidar_calibration.egg-info/SOURCES.txt'
+[  9%] Built target ament_cmake_python_build_direct_visual_lidar_calibration_egg

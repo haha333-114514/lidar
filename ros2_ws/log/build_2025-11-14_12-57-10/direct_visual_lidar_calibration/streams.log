@@ -1,0 +1,129 @@
+[0.011s] Invoking command in '/home/wang/Desktop/lidar/ros2_ws/build/direct_visual_lidar_calibration': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/wang/Desktop/lidar/ros2_ws/build/direct_visual_lidar_calibration -- -j24 -l24
+[0.104s] [35m[1mConsolidate compiler generated dependencies of target direct_visual_lidar_calibration[0m
+[0.104s] [  0%] Built target ament_cmake_python_copy_direct_visual_lidar_calibration
+[0.178s] [ 61%] Built target direct_visual_lidar_calibration
+[0.187s] [35m[1mConsolidate compiler generated dependencies of target viewer[0m
+[0.187s] [35m[1mConsolidate compiler generated dependencies of target preprocess_map[0m
+[0.187s] [35m[1mConsolidate compiler generated dependencies of target calibrate[0m
+[0.188s] [35m[1mConsolidate compiler generated dependencies of target initial_guess_manual[0m
+[0.188s] [35m[1mConsolidate compiler generated dependencies of target initial_guess_auto[0m
+[0.188s] [35m[1mConsolidate compiler generated dependencies of target preprocess[0m
+[0.206s] [ 67%] Built target viewer
+[0.207s] [ 74%] Built target initial_guess_manual
+[0.210s] [ 80%] Built target calibrate
+[0.212s] [ 87%] Built target initial_guess_auto
+[0.213s] [ 93%] Built target preprocess_map
+[0.219s] [100%] Built target preprocess
+[0.246s] running egg_info
+[0.247s] writing direct_visual_lidar_calibration.egg-info/PKG-INFO
+[0.247s] writing dependency_links to direct_visual_lidar_calibration.egg-info/dependency_links.txt
+[0.247s] writing top-level names to direct_visual_lidar_calibration.egg-info/top_level.txt
+[0.248s] reading manifest file 'direct_visual_lidar_calibration.egg-info/SOURCES.txt'
+[0.249s] writing manifest file 'direct_visual_lidar_calibration.egg-info/SOURCES.txt'
+[0.267s] [100%] Built target ament_cmake_python_build_direct_visual_lidar_calibration_egg
+[0.276s] Invoked command in '/home/wang/Desktop/lidar/ros2_ws/build/direct_visual_lidar_calibration' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/wang/Desktop/lidar/ros2_ws/build/direct_visual_lidar_calibration -- -j24 -l24
+[0.289s] Invoking command in '/home/wang/Desktop/lidar/ros2_ws/build/direct_visual_lidar_calibration': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/wang/Desktop/lidar/ros2_ws/build/direct_visual_lidar_calibration
+[0.298s] -- Install configuration: "RelWithDebInfo"
+[0.299s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/lib/libdirect_visual_lidar_calibration.so
+[0.300s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/lib/direct_visual_lidar_calibration/preprocess_map
+[0.300s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/lib/direct_visual_lidar_calibration/initial_guess_manual
+[0.301s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/lib/direct_visual_lidar_calibration/initial_guess_auto
+[0.302s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/lib/direct_visual_lidar_calibration/calibrate
+[0.302s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/lib/direct_visual_lidar_calibration/viewer
+[0.303s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/share/direct_visual_lidar_calibration/environment/pythonpath.sh
+[0.303s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/share/direct_visual_lidar_calibration/environment/pythonpath.dsv
+[0.303s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/local/lib/python3.10/dist-packages/direct_visual_lidar_calibration-0.0.0-py3.10.egg-info
+[0.303s] -- Installing: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/local/lib/python3.10/dist-packages/direct_visual_lidar_calibration-0.0.0-py3.10.egg-info/PKG-INFO
+[0.303s] -- Installing: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/local/lib/python3.10/dist-packages/direct_visual_lidar_calibration-0.0.0-py3.10.egg-info/dependency_links.txt
+[0.303s] -- Installing: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/local/lib/python3.10/dist-packages/direct_visual_lidar_calibration-0.0.0-py3.10.egg-info/top_level.txt
+[0.303s] -- Installing: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/local/lib/python3.10/dist-packages/direct_visual_lidar_calibration-0.0.0-py3.10.egg-info/SOURCES.txt
+[0.304s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/local/lib/python3.10/dist-packages/direct_visual_lidar_calibration
+[0.304s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/local/lib/python3.10/dist-packages/direct_visual_lidar_calibration/__init__.py
+[0.332s] Listing '/home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/local/lib/python3.10/dist-packages/direct_visual_lidar_calibration'...
+[0.335s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/lib/direct_visual_lidar_calibration/find_matches_superglue.py
+[0.335s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/share/direct_visual_lidar_calibration/environment/library_path.sh
+[0.335s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/share/direct_visual_lidar_calibration/environment/library_path.dsv
+[0.335s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include
+[0.335s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal
+[0.335s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/common
+[0.335s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/common/integrated_ct_icp_factor.hpp
+[0.335s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/common/frame_cpu.hpp
+[0.335s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/common/frame_traits.hpp
+[0.335s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/common/concurrent_queue.hpp
+[0.335s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/common/integrated_ct_gicp_factor.hpp
+[0.335s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/common/points_color_updater.hpp
+[0.335s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/common/estimate_fov.hpp
+[0.335s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/common/ivox.hpp
+[0.335s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/common/visual_lidar_data.hpp
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/common/cloud_covariance_estimation.hpp
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/common/integrated_ct_icp_factor_impl.hpp
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/common/console_colors.hpp
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/common/vector3i_hash.hpp
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/common/visual_lidar_visualizer.hpp
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/common/time_keeper.hpp
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/common/estimate_pose.hpp
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/common/statistical_median_filter.hpp
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/common/kdtree2.hpp
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/common/raw_points.hpp
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/common/frame.hpp
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/common/ros_cloud_converter.hpp
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/common/nearest_neighbor_search.hpp
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/common/integrated_ct_gicp_factor_impl.hpp
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/preprocess
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/preprocess/generate_lidar_image.hpp
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/preprocess/point_cloud_integrator.hpp
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/preprocess/preprocess.hpp
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/preprocess/static_point_cloud_integrator.hpp
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/preprocess/dynamic_point_cloud_integrator.hpp
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/costs
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/costs/reprojection_cost.hpp
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/costs/nid_cost.hpp
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/calib
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/calib/cost_calculator.hpp
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/calib/view_culling.hpp
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/calib/visual_camera_calibration.hpp
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/vlcal/calib/cost_calculator_nid.hpp
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/dfo
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/dfo/optimizer.hpp
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/dfo/nelder_mead.hpp
+[0.336s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/dfo/directional_direct_search.hpp
+[0.337s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/nanoflann.hpp
+[0.337s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/test
+[0.337s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/test/detect_sphere.hpp
+[0.337s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/test/calib
+[0.337s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/test/calib/cost_scaller.hpp
+[0.337s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/test/calib/line_fitting.hpp
+[0.337s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/test/calib/cost_calculator_edge.hpp
+[0.337s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/test/calib/edge_extraction.hpp
+[0.337s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/test/calib/nearest_neighbor_search.hpp
+[0.337s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/camera
+[0.337s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/camera/omnidir.hpp
+[0.337s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/camera/create_camera.hpp
+[0.337s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/camera/pinhole.hpp
+[0.337s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/camera/equirectangular.hpp
+[0.337s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/camera/generic_camera_base.hpp
+[0.337s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/camera/rational_polynomial.hpp
+[0.337s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/camera/traits.hpp
+[0.337s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/camera/atan.hpp
+[0.337s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/camera/fisheye.hpp
+[0.337s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/include/camera/generic_camera.hpp
+[0.337s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/lib/direct_visual_lidar_calibration/preprocess
+[0.337s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/share/ament_index/resource_index/package_run_dependencies/direct_visual_lidar_calibration
+[0.337s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/share/ament_index/resource_index/parent_prefix_path/direct_visual_lidar_calibration
+[0.337s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/share/direct_visual_lidar_calibration/environment/ament_prefix_path.sh
+[0.337s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/share/direct_visual_lidar_calibration/environment/ament_prefix_path.dsv
+[0.337s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/share/direct_visual_lidar_calibration/environment/path.sh
+[0.337s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/share/direct_visual_lidar_calibration/environment/path.dsv
+[0.337s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/share/direct_visual_lidar_calibration/local_setup.bash
+[0.338s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/share/direct_visual_lidar_calibration/local_setup.sh
+[0.338s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/share/direct_visual_lidar_calibration/local_setup.zsh
+[0.338s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/share/direct_visual_lidar_calibration/local_setup.dsv
+[0.338s] -- Installing: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/share/direct_visual_lidar_calibration/package.dsv
+[0.338s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/share/ament_index/resource_index/packages/direct_visual_lidar_calibration
+[0.338s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/share/direct_visual_lidar_calibration/cmake/ament_cmake_export_libraries-extras.cmake
+[0.338s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/share/direct_visual_lidar_calibration/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.338s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/share/direct_visual_lidar_calibration/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.338s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/share/direct_visual_lidar_calibration/cmake/direct_visual_lidar_calibrationConfig.cmake
+[0.338s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/share/direct_visual_lidar_calibration/cmake/direct_visual_lidar_calibrationConfig-version.cmake
+[0.338s] -- Up-to-date: /home/wang/Desktop/lidar/ros2_ws/install/direct_visual_lidar_calibration/share/direct_visual_lidar_calibration/package.xml
+[0.338s] Invoked command in '/home/wang/Desktop/lidar/ros2_ws/build/direct_visual_lidar_calibration' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/wang/Desktop/lidar/ros2_ws/build/direct_visual_lidar_calibration

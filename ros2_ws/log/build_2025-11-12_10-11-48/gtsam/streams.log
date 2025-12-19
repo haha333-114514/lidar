@@ -1,0 +1,212 @@
+[0.009s] Invoking command in '/home/wang/Desktop/lidar/ros2_ws/build/gtsam': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/wang/Desktop/lidar/ros2_ws/third_party/gtsam -DCMAKE_INSTALL_PREFIX=/home/wang/Desktop/lidar/ros2_ws/install/gtsam
+[0.064s] -- The CXX compiler identification is GNU 11.4.0
+[0.101s] -- The C compiler identification is GNU 11.4.0
+[0.109s] -- Detecting CXX compiler ABI info
+[0.175s] -- Detecting CXX compiler ABI info - done
+[0.182s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.182s] -- Detecting CXX compile features
+[0.182s] -- Detecting CXX compile features - done
+[0.184s] -- Detecting C compiler ABI info
+[0.242s] -- Detecting C compiler ABI info - done
+[0.250s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.250s] -- Detecting C compile features
+[0.250s] -- Detecting C compile features - done
+[0.251s] -- GTSAM Version: 4.2a9
+[0.253s] -- Performing Test COMPILER_HAS_WSUGGEST_OVERRIDE
+[0.316s] -- Performing Test COMPILER_HAS_WSUGGEST_OVERRIDE - Success
+[0.316s] -- Performing Test COMPILER_HAS_WMISSING_OVERRIDE
+[0.334s] -- Performing Test COMPILER_HAS_WMISSING_OVERRIDE - Failed
+[0.336s] -- GTSAM_POSE3_EXPMAP=ON, enabling GTSAM_ROT3_EXPMAP as well
+[0.628s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.65") found components: serialization system filesystem thread program_options date_time timer chrono regex 
+[0.632s] -- Found Eigen version: 3.3.7
+[0.635s] -- Looking for execinfo.h
+[0.797s] -- Looking for execinfo.h - found
+[0.799s] -- Looking for getline
+[0.973s] -- Looking for getline - found
+[1.123s] -- checking for thread-local storage - found
+[1.131s] -- Could NOT find MKL (missing: MKL_INCLUDE_DIR MKL_LIBRARIES) 
+[1.749s] -- Found OpenMP_C: -fopenmp (found version "4.5") 
+[1.959s] -- Found OpenMP_CXX: -fopenmp (found version "4.5") 
+[1.960s] -- Found OpenMP: TRUE (found version "4.5")  
+[1.995s] -- Found TBB: /usr/include (found suitable version "2021.5", minimum required is "4.4") found components: tbb tbbmalloc 
+[2.001s] -- Building 3rdparty
+[2.018s] -- Could NOT find GeographicLib (missing: GeographicLib_LIBRARY_DIRS GeographicLib_LIBRARIES GeographicLib_INCLUDE_DIRS) 
+[2.034s] -- Building base
+[2.051s] -- Building basis
+[2.067s] -- Building geometry
+[2.096s] -- Building inference
+[2.104s] -- Building symbolic
+[2.117s] -- Building discrete
+[2.130s] -- Building hybrid
+[2.147s] -- Building linear
+[2.163s] -- Building nonlinear
+[2.169s] -- Building sam
+[2.173s] -- Building sfm
+[2.179s] -- Building slam
+[2.191s] -- Building navigation
+[2.199s] -- GTSAM Version: 4.2.0
+[2.200s] -- Install prefix: /home/wang/Desktop/lidar/ros2_ws/install/gtsam
+[2.200s] -- Building GTSAM - shared: ON
+[2.242s] -- Building base_unstable
+[2.245s] -- Building geometry_unstable
+[2.250s] -- Building linear_unstable
+[2.252s] -- Building discrete_unstable
+[2.257s] -- Building dynamics_unstable
+[2.261s] -- Building nonlinear_unstable
+[2.267s] -- Building slam_unstable
+[2.282s] -- Building partition_unstable
+[2.282s] -- GTSAM_UNSTABLE Version: 4.2.0
+[2.283s] -- Install prefix: /home/wang/Desktop/lidar/ros2_ws/install/gtsam
+[2.291s] -- Wrote /home/wang/Desktop/lidar/ros2_ws/build/gtsam/GTSAMConfig.cmake
+[2.291s] -- Wrote /home/wang/Desktop/lidar/ros2_ws/build/gtsam/GTSAM_UNSTABLEConfig.cmake
+[2.294s] -- Could NOT find Doxygen (missing: DOXYGEN_EXECUTABLE) 
+[2.296s] -- ===============================================================
+[2.296s] -- ================  Configuration Options  ======================
+[2.296s] --  CMAKE_CXX_COMPILER_ID type                       : GNU
+[2.298s] --  CMAKE_CXX_COMPILER_VERSION                       : 11.4.0
+[2.298s] --  CMake version                                    : 3.22.1
+[2.298s] --  CMake generator                                  : Unix Makefiles
+[2.298s] --  CMake build tool                                 : /usr/bin/gmake
+[2.298s] -- Build flags                                               
+[2.298s] --  Build Tests                                      : Enabled
+[2.300s] --  Build examples with 'make all'                   : Enabled
+[2.300s] --  Build timing scripts with 'make all'             : Disabled
+[2.301s] --  Build shared GTSAM libraries                     : Enabled
+[2.301s] --  Put build type in library name                   : Enabled
+[2.301s] --  Build libgtsam_unstable                          : Enabled
+[2.301s] --  Build GTSAM unstable Python                      : Enabled
+[2.301s] --  Build MATLAB Toolbox for unstable                : Disabled
+[2.301s] --  Build for native architecture                    : Disabled
+[2.301s] --  Build type                                       : Release
+[2.301s] --  C compilation flags                              :  -O3 -DNDEBUG
+[2.301s] --  C++ compilation flags                            :  -O3 -DNDEBUG
+[2.301s] --  GTSAM_COMPILE_FEATURES_PUBLIC                    : cxx_std_11
+[2.301s] --  GTSAM_COMPILE_OPTIONS_PUBLIC                     : 
+[2.301s] --  GTSAM_COMPILE_DEFINITIONS_PUBLIC                 : 
+[2.301s] --  GTSAM_COMPILE_OPTIONS_PUBLIC_RELEASE             : 
+[2.301s] --  GTSAM_COMPILE_DEFINITIONS_PUBLIC_RELEASE         : 
+[2.301s] --  Use System Eigen                                 : OFF (Using version: 3.3.7)
+[2.301s] --  Use System Metis                                 : OFF
+[2.303s] --  Using Boost version                              : 1.74.0
+[2.303s] --  Use Intel TBB                                    : Yes (Version: 2021.5)
+[2.303s] --  Eigen will use MKL                               : MKL not found
+[2.303s] --  Eigen will use MKL and OpenMP                    : OpenMP found but GTSAM_WITH_EIGEN_MKL is disabled
+[2.303s] --  Default allocator                                : TBB
+[2.303s] --  Cheirality exceptions enabled                    : YES
+[2.303s] --  Build with ccache                                : No
+[2.304s] -- Packaging flags
+[2.304s] --  CPack Source Generator                           : TGZ
+[2.304s] --  CPack Generator                                  : TGZ
+[2.304s] -- GTSAM flags                                               
+[2.305s] --  Quaternions as default Rot3                      : Disabled
+[2.305s] --  Runtime consistency checking                     : Disabled
+[2.307s] --  Rot3 retract is full ExpMap                      : Enabled
+[2.307s] --  Pose3 retract is full ExpMap                     : Enabled
+[2.307s] --  Allow features deprecated in GTSAM 4.2           : Enabled
+[2.308s] --  Metis-based Nested Dissection                    : Enabled
+[2.308s] --  Use tangent-space preintegration                 : Enabled
+[2.308s] -- MATLAB toolbox flags
+[2.308s] --  Install MATLAB toolbox                           : Disabled
+[2.308s] -- Python toolbox flags                                      
+[2.308s] --  Build Python module with pybind                  : Disabled
+[2.308s] -- ===============================================================
+[2.324s] -- Configuring done
+[4.757s] -- Generating done
+[5.553s] -- Build files have been written to: /home/wang/Desktop/lidar/ros2_ws/build/gtsam
+[5.676s] Invoked command in '/home/wang/Desktop/lidar/ros2_ws/build/gtsam' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/wang/Desktop/lidar/ros2_ws/third_party/gtsam -DCMAKE_INSTALL_PREFIX=/home/wang/Desktop/lidar/ros2_ws/install/gtsam
+[5.677s] Invoking command in '/home/wang/Desktop/lidar/ros2_ws/build/gtsam': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/wang/Desktop/lidar/ros2_ws/build/gtsam -- -j24 -l24
+[6.140s] [  0%] [32mBuilding CXX object CppUnitLite/CMakeFiles/CppUnitLite.dir/Test.cpp.o[0m
+[6.148s] [  2%] [32mBuilding CXX object CppUnitLite/CMakeFiles/CppUnitLite.dir/TestResult.cpp.o[0m
+[6.152s] [  2%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/b64.c.o[0m
+[6.161s] [  2%] [32mBuilding CXX object CppUnitLite/CMakeFiles/CppUnitLite.dir/TestRegistry.cpp.o[0m
+[6.172s] [  2%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/csr.c.o[0m
+[6.174s] [  2%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/blas.c.o[0m
+[6.186s] [  2%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/error.c.o[0m
+[6.187s] [  5%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/evaluate.c.o[0m
+[6.187s] [  5%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/fkvkselect.c.o[0m
+[6.223s] [  5%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/getopt.c.o[0m
+[6.224s] [  5%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/fs.c.o[0m
+[6.253s] [  5%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/gkregex.c.o[0m
+[6.257s] [  5%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/graph.c.o[0m
+[6.264s] [  5%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/htable.c.o[0m
+[6.267s] [  5%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/io.c.o[0m
+[6.281s] [  5%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/itemsets.c.o[0m
+[6.290s] [  5%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/mcore.c.o[0m
+[6.294s] [  5%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/memory.c.o[0m
+[6.303s] [  7%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/omp.c.o[0m
+[6.322s] [  7%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/pqueue.c.o[0m
+[6.322s] [  7%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/pdb.c.o[0m
+[6.337s] [  7%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/random.c.o[0m
+[6.347s] [  7%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/seq.c.o[0m
+[6.364s] [  7%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/rw.c.o[0m
+[6.375s] [  7%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/sort.c.o[0m
+[6.480s] [  7%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/string.c.o[0m
+[6.483s] [  7%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/timers.c.o[0m
+[6.553s] [ 10%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/util.c.o[0m
+[6.559s] [ 10%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/tokenizer.c.o[0m
+[6.595s] [ 10%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/auxapi.c.o[0m
+[6.704s] [ 10%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/balance.c.o[0m
+[6.713s] [ 10%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/bucketsort.c.o[0m
+[6.749s] [ 10%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/checkgraph.c.o[0m
+[6.753s] [ 10%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/compress.c.o[0m
+[6.755s] [ 10%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/coarsen.c.o[0m
+[6.774s] [ 10%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/contig.c.o[0m
+[6.803s] [ 10%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/debug.c.o[0m
+[6.827s] [ 13%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/fortran.c.o[0m
+[6.830s] [ 13%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/fm.c.o[0m
+[6.866s] [ 13%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/gklib.c.o[0m
+[6.869s] [ 13%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/frename.c.o[0m
+[6.905s] [ 13%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/graph.c.o[0m
+[7.036s] [ 13%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/initpart.c.o[0m
+[7.076s] [ 13%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/kmetis.c.o[0m
+[7.093s] [ 13%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/kwayfm.c.o[0m
+[7.101s] [ 13%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/kwayrefine.c.o[0m
+[7.143s] [ 13%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/mcutil.c.o[0m
+[7.194s] [ 13%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/mesh.c.o[0m
+[7.211s] [ 13%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/meshpart.c.o[0m
+[7.245s] [ 15%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/minconn.c.o[0m
+[7.284s] [ 15%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/mincover.c.o[0m
+[7.392s] [ 15%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/mmd.c.o[0m
+[7.407s] [ 15%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/ometis.c.o[0m
+[7.479s] [ 15%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/options.c.o[0m
+[7.496s] [ 15%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/parmetis.c.o[0m
+[7.496s] [ 15%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/pmetis.c.o[0m
+[7.629s] [ 15%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/refine.c.o[0m
+[7.777s] [ 15%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/separator.c.o[0m
+[7.857s] [ 15%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/sfm.c.o[0m
+[7.920s] [ 18%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/srefine.c.o[0m
+[7.951s] [ 18%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/stat.c.o[0m
+[7.993s] [ 18%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/util.c.o[0m
+[7.993s] [ 18%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/timing.c.o[0m
+[8.003s] [ 18%] [32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/wspace.c.o[0m
+[9.437s] [ 18%] [32m[1mLinking C shared library libmetis-gtsam.so[0m
+[9.604s] [ 18%] Built target metis-gtsam
+[9.682s] [ 18%] [32mBuilding C object gtsam/CMakeFiles/gtsam.dir/3rdparty/CCOLAMD/Source/ccolamd.c.o[0m
+[9.688s] [ 18%] [32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/base/DSFVector.cpp.o[0m
+[9.692s] [ 18%] [32mBuilding C object gtsam/CMakeFiles/gtsam.dir/3rdparty/SuiteSparse_config/SuiteSparse_config.c.o[0m
+[9.700s] [ 18%] [32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/base/Matrix.cpp.o[0m
+[9.703s] [ 18%] [32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/base/SymmetricBlockMatrix.cpp.o[0m
+[9.708s] [ 18%] [32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/base/Vector.cpp.o[0m
+[9.723s] [ 18%] [32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/base/VerticalBlockMatrix.cpp.o[0m
+[9.733s] [ 18%] [32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/base/cholesky.cpp.o[0m
+[9.744s] [ 21%] [32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/base/debug.cpp.o[0m
+[9.759s] [ 21%] [32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/base/timing.cpp.o[0m
+[9.767s] [ 21%] [32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/basis/Chebyshev.cpp.o[0m
+[9.770s] [ 21%] [32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/base/types.cpp.o[0m
+[9.770s] [ 21%] [32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/base/utilities.cpp.o[0m
+[9.780s] [ 21%] [32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/basis/Chebyshev2.cpp.o[0m
+[9.785s] [ 21%] [32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/geometry/Cal3.cpp.o[0m
+[9.785s] [ 21%] [32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/geometry/Cal3Bundler.cpp.o[0m
+[9.805s] [ 21%] [32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/geometry/Cal3Fisheye.cpp.o[0m
+[9.806s] [ 21%] [32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/geometry/Cal3DS2_Base.cpp.o[0m
+[9.830s] [ 21%] [32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/geometry/Cal3DS2.cpp.o[0m
+[9.888s] [ 23%] [32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/geometry/Cal3Unified.cpp.o[0m
+[9.907s] [ 23%] [32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/geometry/Cal3_S2.cpp.o[0m
+[9.908s] [ 23%] [32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/geometry/Cal3_S2Stereo.cpp.o[0m
+[10.088s] [ 23%] [32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/geometry/CalibratedCamera.cpp.o[0m
+[10.121s] [ 23%] [32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/geometry/Cyclic.cpp.o[0m
+[10.431s] [ 23%] [32m[1mLinking CXX static library libCppUnitLite.a[0m
+[10.556s] [ 23%] Built target CppUnitLite
+[10.620s] [ 23%] [32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/geometry/EssentialMatrix.cpp.o[0m
+[11.500s] [ 23%] [32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/geometry/Line3.cpp.o[0m
+[11.606s] [ 23%] [32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/geometry/OrientedPlane3.cpp.o[0m

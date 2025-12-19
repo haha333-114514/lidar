@@ -1,0 +1,39 @@
+[0.009s] Invoking command in '/home/wang/Desktop/lidar/ros2_ws/build/direct_visual_lidar_calibration': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/wang/Desktop/lidar/ros2_ws/build/direct_visual_lidar_calibration -- -j24 -l24
+[0.057s] [35m[1mConsolidate compiler generated dependencies of target direct_visual_lidar_calibration[0m
+[0.063s] [  0%] Built target ament_cmake_python_copy_direct_visual_lidar_calibration
+[0.110s] [  3%] [32mBuilding CXX object CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp.o[0m
+[0.110s] [  6%] [32mBuilding CXX object CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/calib/visual_camera_calibration.cpp.o[0m
+[0.110s] [  9%] [32mBuilding CXX object CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/preprocess/preprocess.cpp.o[0m
+[0.214s] running egg_info
+[0.214s] writing direct_visual_lidar_calibration.egg-info/PKG-INFO
+[0.214s] writing dependency_links to direct_visual_lidar_calibration.egg-info/dependency_links.txt
+[0.214s] writing top-level names to direct_visual_lidar_calibration.egg-info/top_level.txt
+[0.216s] reading manifest file 'direct_visual_lidar_calibration.egg-info/SOURCES.txt'
+[0.216s] writing manifest file 'direct_visual_lidar_calibration.egg-info/SOURCES.txt'
+[0.235s] [  9%] Built target ament_cmake_python_build_direct_visual_lidar_calibration_egg
+[3.405s] In file included from [01m[K/usr/local/include/gtsam/base/Matrix.h:28[m[K,
+[3.405s]                  from [01m[K/usr/local/include/gtsam/base/Manifold.h:22[m[K,
+[3.405s]                  from [01m[K/usr/local/include/gtsam/geometry/BearingRange.h:21[m[K,
+[3.405s]                  from [01m[K/usr/local/include/gtsam/geometry/Pose3.h:22[m[K,
+[3.405s]                  from [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/include/vlcal/preprocess/dynamic_point_cloud_integrator.hpp:8[m[K,
+[3.405s]                  from [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp:1[m[K:
+[3.405s] [01m[K/usr/local/include/gtsam/base/Vector.h:76:30:[m[K [01;31m[Kerror: [m[Kstatic assertion failed: Error: GTSAM was built against a different version of Eigen
+[3.406s]    76 |     GTSAM_EIGEN_VERSION_MAJOR[01;31m[K=[m[K=EIGEN_MAJOR_VERSION,
+[3.406s]       |                              [01;31m[K^[m[K
+[4.577s] In file included from [01m[K/usr/local/include/gtsam/base/Matrix.h:28[m[K,
+[4.577s]                  from [01m[K/usr/local/include/gtsam/base/Manifold.h:22[m[K,
+[4.577s]                  from [01m[K/usr/local/include/gtsam/geometry/BearingRange.h:21[m[K,
+[4.577s]                  from [01m[K/usr/local/include/gtsam/geometry/Pose3.h:22[m[K,
+[4.577s]                  from [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/calib/visual_camera_calibration.cpp:16[m[K:
+[4.577s] [01m[K/usr/local/include/gtsam/base/Vector.h:76:30:[m[K [01;31m[Kerror: [m[Kstatic assertion failed: Error: GTSAM was built against a different version of Eigen
+[4.577s]    76 |     GTSAM_EIGEN_VERSION_MAJOR[01;31m[K=[m[K=EIGEN_MAJOR_VERSION,
+[4.577s]       |                              [01;31m[K^[m[K
+[5.989s] In file included from [01m[K/usr/local/include/gtsam/base/Matrix.h:28[m[K,
+[5.989s]                  from [01m[K/usr/local/include/gtsam/base/Manifold.h:22[m[K,
+[5.989s]                  from [01m[K/usr/local/include/gtsam/geometry/BearingRange.h:21[m[K,
+[5.989s]                  from [01m[K/usr/local/include/gtsam/geometry/Pose3.h:22[m[K,
+[5.989s]                  from [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/include/vlcal/preprocess/dynamic_point_cloud_integrator.hpp:8[m[K,
+[5.989s]                  from [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/preprocess/preprocess.cpp:24[m[K:
+[5.990s] [01m[K/usr/local/include/gtsam/base/Vector.h:76:30:[m[K [01;31m[Kerror: [m[Kstatic assertion failed: Error: GTSAM was built against a different version of Eigen
+[5.990s]    76 |     GTSAM_EIGEN_VERSION_MAJOR[01;31m[K=[m[K=EIGEN_MAJOR_VERSION,
+[5.990s]       |                              [01;31m[K^[m[K

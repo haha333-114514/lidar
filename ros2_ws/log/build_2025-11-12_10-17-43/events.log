@@ -1,0 +1,203 @@
+[0.000000] (-) TimerEvent: {}
+[0.000174] (-) JobUnselected: {'identifier': 'ceres-solver'}
+[0.000210] (-) JobUnselected: {'identifier': 'gtsam'}
+[0.000236] (-) JobUnselected: {'identifier': 'iridescence'}
+[0.000262] (direct_visual_lidar_calibration) JobQueued: {'identifier': 'direct_visual_lidar_calibration', 'dependencies': OrderedDict()}
+[0.000290] (direct_visual_lidar_calibration) JobStarted: {'identifier': 'direct_visual_lidar_calibration'}
+[0.008930] (direct_visual_lidar_calibration) JobProgress: {'identifier': 'direct_visual_lidar_calibration', 'progress': 'cmake'}
+[0.010228] (direct_visual_lidar_calibration) JobProgress: {'identifier': 'direct_visual_lidar_calibration', 'progress': 'build'}
+[0.011375] (direct_visual_lidar_calibration) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/wang/Desktop/lidar/ros2_ws/build/direct_visual_lidar_calibration', '--', '-j24', '-l24'], 'cwd': '/home/wang/Desktop/lidar/ros2_ws/build/direct_visual_lidar_calibration', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7890/'), ('no_proxy', 'localhost,127.0.0.0/8,::1'), ('LANGUAGE', 'en_US:en'), ('USER', 'wang'), ('LC_TIME', 'zh_CN.UTF-8'), ('all_proxy', 'socks5://127.0.0.1:7891'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/wang'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.0/8,::1'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '12232'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=a223c8f9f63b98d0666bdd3e6913ed89'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:7890'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'wang'), ('ALL_PROXY', 'socks://127.0.0.1:7891/'), ('http_proxy', 'http://127.0.0.1:7890'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'wang'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/wang/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/wang/.fishros/bin/'), ('SESSION_MANAGER', 'local/wang-Legion-Y7000P-IRX9:@/tmp/.ICE-unix/12232,unix/wang-Legion-Y7000P-IRX9:/tmp/.ICE-unix/12232'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/de37b86d_1bb8_4598_b80e_34952f9a75d2'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.ZLWAG3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.102'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/wang/Desktop/lidar/ros2_ws/build/direct_visual_lidar_calibration'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=a223c8f9f63b98d0666bdd3e6913ed89'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/path/to/SuperGluePretrainedNetwork'), ('HTTP_PROXY', 'http://127.0.0.1:7890/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.099378] (-) TimerEvent: {}
+[0.130390] (direct_visual_lidar_calibration) StdoutLine: {'line': b'[  0%] Built target ament_cmake_python_copy_direct_visual_lidar_calibration\n'}
+[0.192025] (direct_visual_lidar_calibration) StdoutLine: {'line': b'[  3%] \x1b[32mBuilding CXX object CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/preprocess/preprocess.cpp.o\x1b[0m\n'}
+[0.199482] (-) TimerEvent: {}
+[0.200719] (direct_visual_lidar_calibration) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding CXX object CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp.o\x1b[0m\n'}
+[0.202722] (direct_visual_lidar_calibration) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding CXX object CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/calib/visual_camera_calibration.cpp.o\x1b[0m\n'}
+[0.299607] (-) TimerEvent: {}
+[0.399990] (-) TimerEvent: {}
+[0.495552] (direct_visual_lidar_calibration) StdoutLine: {'line': b'running egg_info\n'}
+[0.496524] (direct_visual_lidar_calibration) StdoutLine: {'line': b'writing direct_visual_lidar_calibration.egg-info/PKG-INFO\n'}
+[0.496831] (direct_visual_lidar_calibration) StdoutLine: {'line': b'writing dependency_links to direct_visual_lidar_calibration.egg-info/dependency_links.txt\n'}
+[0.497153] (direct_visual_lidar_calibration) StdoutLine: {'line': b'writing top-level names to direct_visual_lidar_calibration.egg-info/top_level.txt\n'}
+[0.500038] (direct_visual_lidar_calibration) StdoutLine: {'line': b"reading manifest file 'direct_visual_lidar_calibration.egg-info/SOURCES.txt'\n"}
+[0.500216] (-) TimerEvent: {}
+[0.501184] (direct_visual_lidar_calibration) StdoutLine: {'line': b"writing manifest file 'direct_visual_lidar_calibration.egg-info/SOURCES.txt'\n"}
+[0.538362] (direct_visual_lidar_calibration) StdoutLine: {'line': b'[  9%] Built target ament_cmake_python_build_direct_visual_lidar_calibration_egg\n'}
+[0.600430] (-) TimerEvent: {}
+[0.700795] (-) TimerEvent: {}
+[0.801269] (-) TimerEvent: {}
+[0.901723] (-) TimerEvent: {}
+[1.002277] (-) TimerEvent: {}
+[1.102737] (-) TimerEvent: {}
+[1.203245] (-) TimerEvent: {}
+[1.303798] (-) TimerEvent: {}
+[1.404372] (-) TimerEvent: {}
+[1.504931] (-) TimerEvent: {}
+[1.605479] (-) TimerEvent: {}
+[1.706027] (-) TimerEvent: {}
+[1.806587] (-) TimerEvent: {}
+[1.907134] (-) TimerEvent: {}
+[2.007722] (-) TimerEvent: {}
+[2.108278] (-) TimerEvent: {}
+[2.208860] (-) TimerEvent: {}
+[2.309425] (-) TimerEvent: {}
+[2.409968] (-) TimerEvent: {}
+[2.510483] (-) TimerEvent: {}
+[2.610973] (-) TimerEvent: {}
+[2.711410] (-) TimerEvent: {}
+[2.811773] (-) TimerEvent: {}
+[2.912201] (-) TimerEvent: {}
+[3.012577] (-) TimerEvent: {}
+[3.113012] (-) TimerEvent: {}
+[3.213450] (-) TimerEvent: {}
+[3.229498] (direct_visual_lidar_calibration) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/local/include/gtsam/base/Matrix.h:28\x1b[m\x1b[K,\n'}
+[3.229757] (direct_visual_lidar_calibration) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/local/include/gtsam/base/Manifold.h:22\x1b[m\x1b[K,\n'}
+[3.229837] (direct_visual_lidar_calibration) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/local/include/gtsam/geometry/BearingRange.h:21\x1b[m\x1b[K,\n'}
+[3.229900] (direct_visual_lidar_calibration) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/local/include/gtsam/geometry/Pose3.h:22\x1b[m\x1b[K,\n'}
+[3.229956] (direct_visual_lidar_calibration) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/include/vlcal/preprocess/dynamic_point_cloud_integrator.hpp:8\x1b[m\x1b[K,\n'}
+[3.230014] (direct_visual_lidar_calibration) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp:1\x1b[m\x1b[K:\n'}
+[3.230070] (direct_visual_lidar_calibration) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/local/include/gtsam/base/Vector.h:76:30:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kstatic assertion failed: Error: GTSAM was built against a different version of Eigen\n'}
+[3.230132] (direct_visual_lidar_calibration) StderrLine: {'line': b'   76 |     GTSAM_EIGEN_VERSION_MAJOR\x1b[01;31m\x1b[K=\x1b[m\x1b[K=EIGEN_MAJOR_VERSION,\n'}
+[3.230187] (direct_visual_lidar_calibration) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[3.313571] (-) TimerEvent: {}
+[3.413935] (-) TimerEvent: {}
+[3.514396] (-) TimerEvent: {}
+[3.614759] (-) TimerEvent: {}
+[3.715191] (-) TimerEvent: {}
+[3.815570] (-) TimerEvent: {}
+[3.915995] (-) TimerEvent: {}
+[4.016363] (-) TimerEvent: {}
+[4.116707] (-) TimerEvent: {}
+[4.216632] (direct_visual_lidar_calibration) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/local/include/gtsam/base/Matrix.h:28\x1b[m\x1b[K,\n'}
+[4.216870] (-) TimerEvent: {}
+[4.217006] (direct_visual_lidar_calibration) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/local/include/gtsam/base/Manifold.h:22\x1b[m\x1b[K,\n'}
+[4.217087] (direct_visual_lidar_calibration) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/local/include/gtsam/geometry/BearingRange.h:21\x1b[m\x1b[K,\n'}
+[4.217152] (direct_visual_lidar_calibration) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/local/include/gtsam/geometry/Pose3.h:22\x1b[m\x1b[K,\n'}
+[4.217213] (direct_visual_lidar_calibration) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/calib/visual_camera_calibration.cpp:16\x1b[m\x1b[K:\n'}
+[4.217275] (direct_visual_lidar_calibration) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/local/include/gtsam/base/Vector.h:76:30:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kstatic assertion failed: Error: GTSAM was built against a different version of Eigen\n'}
+[4.217351] (direct_visual_lidar_calibration) StderrLine: {'line': b'   76 |     GTSAM_EIGEN_VERSION_MAJOR\x1b[01;31m\x1b[K=\x1b[m\x1b[K=EIGEN_MAJOR_VERSION,\n'}
+[4.217430] (direct_visual_lidar_calibration) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[4.317089] (-) TimerEvent: {}
+[4.417497] (-) TimerEvent: {}
+[4.513515] (direct_visual_lidar_calibration) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/local/include/gtsam/base/Matrix.h:28\x1b[m\x1b[K,\n'}
+[4.513759] (direct_visual_lidar_calibration) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/local/include/gtsam/base/Manifold.h:22\x1b[m\x1b[K,\n'}
+[4.513861] (direct_visual_lidar_calibration) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/local/include/gtsam/geometry/BearingRange.h:21\x1b[m\x1b[K,\n'}
+[4.513924] (direct_visual_lidar_calibration) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/local/include/gtsam/geometry/Pose3.h:22\x1b[m\x1b[K,\n'}
+[4.513982] (direct_visual_lidar_calibration) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/include/vlcal/preprocess/dynamic_point_cloud_integrator.hpp:8\x1b[m\x1b[K,\n'}
+[4.514042] (direct_visual_lidar_calibration) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/preprocess/preprocess.cpp:24\x1b[m\x1b[K:\n'}
+[4.514101] (direct_visual_lidar_calibration) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/local/include/gtsam/base/Vector.h:76:30:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kstatic assertion failed: Error: GTSAM was built against a different version of Eigen\n'}
+[4.514163] (direct_visual_lidar_calibration) StderrLine: {'line': b'   76 |     GTSAM_EIGEN_VERSION_MAJOR\x1b[01;31m\x1b[K=\x1b[m\x1b[K=EIGEN_MAJOR_VERSION,\n'}
+[4.514227] (direct_visual_lidar_calibration) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[4.517591] (-) TimerEvent: {}
+[4.617980] (-) TimerEvent: {}
+[4.718440] (-) TimerEvent: {}
+[4.818830] (-) TimerEvent: {}
+[4.919279] (-) TimerEvent: {}
+[5.019666] (-) TimerEvent: {}
+[5.120096] (-) TimerEvent: {}
+[5.220491] (-) TimerEvent: {}
+[5.320865] (-) TimerEvent: {}
+[5.421308] (-) TimerEvent: {}
+[5.521706] (-) TimerEvent: {}
+[5.622139] (-) TimerEvent: {}
+[5.722491] (-) TimerEvent: {}
+[5.822864] (-) TimerEvent: {}
+[5.923294] (-) TimerEvent: {}
+[6.023678] (-) TimerEvent: {}
+[6.124132] (-) TimerEvent: {}
+[6.224498] (-) TimerEvent: {}
+[6.324875] (-) TimerEvent: {}
+[6.425308] (-) TimerEvent: {}
+[6.525703] (-) TimerEvent: {}
+[6.626144] (-) TimerEvent: {}
+[6.726544] (-) TimerEvent: {}
+[6.826914] (-) TimerEvent: {}
+[6.927367] (-) TimerEvent: {}
+[7.027726] (-) TimerEvent: {}
+[7.128157] (-) TimerEvent: {}
+[7.228520] (-) TimerEvent: {}
+[7.328895] (-) TimerEvent: {}
+[7.429357] (-) TimerEvent: {}
+[7.529715] (-) TimerEvent: {}
+[7.630144] (-) TimerEvent: {}
+[7.730530] (-) TimerEvent: {}
+[7.830905] (-) TimerEvent: {}
+[7.931380] (-) TimerEvent: {}
+[8.031739] (-) TimerEvent: {}
+[8.132168] (-) TimerEvent: {}
+[8.232627] (-) TimerEvent: {}
+[8.333072] (-) TimerEvent: {}
+[8.433512] (-) TimerEvent: {}
+[8.533886] (-) TimerEvent: {}
+[8.634321] (-) TimerEvent: {}
+[8.734776] (-) TimerEvent: {}
+[8.835238] (-) TimerEvent: {}
+[8.935650] (-) TimerEvent: {}
+[9.036097] (-) TimerEvent: {}
+[9.136583] (-) TimerEvent: {}
+[9.237039] (-) TimerEvent: {}
+[9.337509] (-) TimerEvent: {}
+[9.437966] (-) TimerEvent: {}
+[9.538429] (-) TimerEvent: {}
+[9.638894] (-) TimerEvent: {}
+[9.739368] (-) TimerEvent: {}
+[9.839817] (-) TimerEvent: {}
+[9.940270] (-) TimerEvent: {}
+[10.040749] (-) TimerEvent: {}
+[10.141230] (-) TimerEvent: {}
+[10.241690] (-) TimerEvent: {}
+[10.342144] (-) TimerEvent: {}
+[10.442604] (-) TimerEvent: {}
+[10.543040] (-) TimerEvent: {}
+[10.643472] (-) TimerEvent: {}
+[10.743906] (-) TimerEvent: {}
+[10.844366] (-) TimerEvent: {}
+[10.944811] (-) TimerEvent: {}
+[11.045250] (-) TimerEvent: {}
+[11.145699] (-) TimerEvent: {}
+[11.246142] (-) TimerEvent: {}
+[11.346626] (-) TimerEvent: {}
+[11.447064] (-) TimerEvent: {}
+[11.547504] (-) TimerEvent: {}
+[11.647951] (-) TimerEvent: {}
+[11.748402] (-) TimerEvent: {}
+[11.848761] (-) TimerEvent: {}
+[11.872648] (direct_visual_lidar_calibration) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/direct_visual_lidar_calibration.dir/build.make:230: CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/preprocess/preprocess.cpp.o] Error 1\n'}
+[11.872916] (direct_visual_lidar_calibration) StderrLine: {'line': b'gmake[2]: *** Waiting for unfinished jobs....\n'}
+[11.948900] (-) TimerEvent: {}
+[12.049327] (-) TimerEvent: {}
+[12.149706] (-) TimerEvent: {}
+[12.250155] (-) TimerEvent: {}
+[12.350500] (-) TimerEvent: {}
+[12.450861] (-) TimerEvent: {}
+[12.551284] (-) TimerEvent: {}
+[12.651640] (-) TimerEvent: {}
+[12.752064] (-) TimerEvent: {}
+[12.852483] (-) TimerEvent: {}
+[12.952862] (-) TimerEvent: {}
+[13.053298] (-) TimerEvent: {}
+[13.153657] (-) TimerEvent: {}
+[13.254069] (-) TimerEvent: {}
+[13.260007] (direct_visual_lidar_calibration) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/direct_visual_lidar_calibration.dir/build.make:272: CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp.o] Error 1\n'}
+[13.354259] (-) TimerEvent: {}
+[13.454600] (-) TimerEvent: {}
+[13.554887] (-) TimerEvent: {}
+[13.655266] (-) TimerEvent: {}
+[13.755786] (-) TimerEvent: {}
+[13.856167] (-) TimerEvent: {}
+[13.956563] (-) TimerEvent: {}
+[14.056888] (-) TimerEvent: {}
+[14.157236] (-) TimerEvent: {}
+[14.257614] (-) TimerEvent: {}
+[14.357986] (-) TimerEvent: {}
+[14.458365] (-) TimerEvent: {}
+[14.558667] (-) TimerEvent: {}
+[14.658983] (-) TimerEvent: {}
+[14.759370] (-) TimerEvent: {}
+[14.850888] (direct_visual_lidar_calibration) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/direct_visual_lidar_calibration.dir/build.make:314: CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/calib/visual_camera_calibration.cpp.o] Error 1\n'}
+[14.851327] (direct_visual_lidar_calibration) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:152: CMakeFiles/direct_visual_lidar_calibration.dir/all] Error 2\n'}
+[14.851496] (direct_visual_lidar_calibration) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[14.854632] (direct_visual_lidar_calibration) CommandEnded: {'returncode': 2}
+[14.859751] (-) TimerEvent: {}
+[14.869056] (direct_visual_lidar_calibration) JobEnded: {'identifier': 'direct_visual_lidar_calibration', 'rc': 2}
+[14.879773] (-) EventReactorShutdown: {}

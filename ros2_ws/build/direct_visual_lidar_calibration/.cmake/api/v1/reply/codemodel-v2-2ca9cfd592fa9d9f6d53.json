@@ -1,0 +1,151 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-RelWithDebInfo-d7fc45bc117b6e51fd90.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10
+					]
+				}
+			],
+			"name" : "RelWithDebInfo",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "direct_visual_lidar_calibration",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_direct_visual_lidar_calibration_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_direct_visual_lidar_calibration_egg-RelWithDebInfo-5f76ed2ff7d300e0dc74.json",
+					"name" : "ament_cmake_python_build_direct_visual_lidar_calibration_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_direct_visual_lidar_calibration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_direct_visual_lidar_calibration-RelWithDebInfo-5c50fddac411c79c6831.json",
+					"name" : "ament_cmake_python_copy_direct_visual_lidar_calibration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "calibrate::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-calibrate-RelWithDebInfo-332bf7d02029c1269adc.json",
+					"name" : "calibrate",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "direct_visual_lidar_calibration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-direct_visual_lidar_calibration-RelWithDebInfo-d7d1071512c598be2235.json",
+					"name" : "direct_visual_lidar_calibration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "direct_visual_lidar_calibration_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-direct_visual_lidar_calibration_uninstall-RelWithDebInfo-f7ed0e8896ff626d1e61.json",
+					"name" : "direct_visual_lidar_calibration_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "initial_guess_auto::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-initial_guess_auto-RelWithDebInfo-6ab63ecf284296240039.json",
+					"name" : "initial_guess_auto",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "initial_guess_manual::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-initial_guess_manual-RelWithDebInfo-5fbb8fc1027539bed8b0.json",
+					"name" : "initial_guess_manual",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "preprocess::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-preprocess-RelWithDebInfo-fe3f348c3a9418cff18a.json",
+					"name" : "preprocess",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "preprocess_map::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-preprocess_map-RelWithDebInfo-f1fe01280717a2c1ac6f.json",
+					"name" : "preprocess_map",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-RelWithDebInfo-76fed46687c0b6b311b7.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "viewer::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-viewer-RelWithDebInfo-54f11f9424739b85e0fd.json",
+					"name" : "viewer",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/wang/Desktop/lidar/ros2_ws/build/direct_visual_lidar_calibration",
+		"source" : "/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

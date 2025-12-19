@@ -1,0 +1,114 @@
+In file included from [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/include/vlcal/common/integrated_ct_icp_factor.hpp:96[m[K,
+                 from [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/include/vlcal/common/integrated_ct_gicp_factor.hpp:3[m[K,
+                 from [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp:11[m[K:
+[01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/include/vlcal/common/integrated_ct_icp_factor_impl.hpp:[m[K In member function ‘[01m[Kvirtual boost::shared_ptr<gtsam::GaussianFactor> vlcal::IntegratedCT_ICPFactor_<TargetFrame, SourceFrame>::linearize(const gtsam::Values&) const[m[K’:
+[01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/include/vlcal/common/integrated_ct_icp_factor_impl.hpp:150:10:[m[K [01;31m[Kerror: [m[Kcould not convert ‘[01m[Kfactor[m[K’ from ‘[01m[Kstd::shared_ptr<gtsam::HessianFactor>[m[K’ to ‘[01m[Kboost::shared_ptr<gtsam::GaussianFactor>[m[K’
+  150 |   return [01;31m[Kfactor[m[K;
+      |          [01;31m[K^~~~~~[m[K
+      |          [01;31m[K|[m[K
+      |          [01;31m[Kstd::shared_ptr<gtsam::HessianFactor>[m[K
+In file included from [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/include/vlcal/common/integrated_ct_gicp_factor.hpp:61[m[K,
+                 from [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp:11[m[K:
+[01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/include/vlcal/common/integrated_ct_gicp_factor_impl.hpp:[m[K In member function ‘[01m[Kvirtual boost::shared_ptr<gtsam::GaussianFactor> vlcal::IntegratedCT_GICPFactor_<TargetFrame, SourceFrame>::linearize(const gtsam::Values&) const[m[K’:
+[01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/include/vlcal/common/integrated_ct_gicp_factor_impl.hpp:141:10:[m[K [01;31m[Kerror: [m[Kcould not convert ‘[01m[Kfactor[m[K’ from ‘[01m[Kstd::shared_ptr<gtsam::HessianFactor>[m[K’ to ‘[01m[Kboost::shared_ptr<gtsam::GaussianFactor>[m[K’
+  141 |   return [01;31m[Kfactor[m[K;
+      |          [01;31m[K^~~~~~[m[K
+      |          [01;31m[K|[m[K
+      |          [01;31m[Kstd::shared_ptr<gtsam::HessianFactor>[m[K
+In file included from [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/include/vlcal/common/integrated_ct_icp_factor.hpp:96[m[K,
+                 from [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/include/vlcal/common/integrated_ct_gicp_factor.hpp:3[m[K,
+                 from [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp:11[m[K:
+/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/include/vlcal/common/integrated_ct_icp_factor.hpp: In instantiation of ‘[01m[Kclass vlcal::IntegratedCT_ICPFactor_<vlcal::iVox, vlcal::Frame>[m[K’:
+[01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/include/vlcal/common/integrated_ct_gicp_factor.hpp:13:7:[m[K   required from ‘[01m[Kclass vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame>[m[K’
+[01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp:88:9:[m[K   required from here
+[01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/include/vlcal/common/integrated_ct_icp_factor_impl.hpp:97:42:[m[K [01;31m[Kerror: [m[Kinvalid covariant return type for ‘[01m[Kboost::shared_ptr<gtsam::GaussianFactor> vlcal::IntegratedCT_ICPFactor_<TargetFrame, SourceFrame>::linearize(const gtsam::Values&) const [with TargetFrame = vlcal::iVox; SourceFrame = vlcal::Frame][m[K’
+   97 | boost::shared_ptr<gtsam::GaussianFactor> [01;31m[KIntegratedCT_ICPFactor_<TargetFrame, SourceFrame>[m[K::linearize(const gtsam::Values& values) const {
+      |                                          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/usr/local/include/gtsam/slam/BetweenFactor.h:22[m[K,
+                 from [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp:3[m[K:
+[01m[K/usr/local/include/gtsam/nonlinear/NonlinearFactor.h:146:3:[m[K [01;36m[Knote: [m[Koverridden function is ‘[01m[Kvirtual std::shared_ptr<gtsam::GaussianFactor> gtsam::NonlinearFactor::linearize(const gtsam::Values&) const[m[K’
+  146 |   [01;36m[Klinearize[m[K(const Values& c) const = 0;
+      |   [01;36m[K^~~~~~~~~[m[K
+In file included from [01m[K/usr/local/include/gtsam/inference/MetisIndex.h:21[m[K,
+                 from [01m[K/usr/local/include/gtsam/inference/Ordering.h:25[m[K,
+                 from [01m[K/usr/local/include/gtsam/linear/VectorValues.h:21[m[K,
+                 from [01m[K/usr/local/include/gtsam/hybrid/HybridValues.h:23[m[K,
+                 from [01m[K/usr/local/include/gtsam/nonlinear/NonlinearFactor.h:25[m[K,
+                 from [01m[K/usr/local/include/gtsam/slam/BetweenFactor.h:22[m[K,
+                 from [01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp:3[m[K:
+/usr/local/include/gtsam/inference/FactorGraph.h: In instantiation of ‘[01m[Kvoid gtsam::FactorGraph<FACTOR>::add(const FACTOR_OR_CONTAINER&) [with FACTOR_OR_CONTAINER = boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >; FACTOR = gtsam::NonlinearFactor][m[K’:
+[01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp:89:12:[m[K   required from here
+[01m[K/usr/local/include/gtsam/inference/FactorGraph.h:242:14:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kgtsam::FactorGraph<gtsam::NonlinearFactor>::push_back(const boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >&)[m[K’
+  242 |     [01;31m[Kpush_back(factorOrContainer)[m[K;
+      |     [01;31m[K~~~~~~~~~^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/local/include/gtsam/inference/FactorGraph.h:147:28:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class DERIVEDFACTOR> gtsam::FactorGraph<FACTOR>::IsDerived<DERIVEDFACTOR> gtsam::FactorGraph<FACTOR>::push_back(std::shared_ptr<_Yp>) [with DERIVEDFACTOR = DERIVEDFACTOR; FACTOR = gtsam::NonlinearFactor][m[K’
+  147 |   IsDerived<DERIVEDFACTOR> [01;36m[Kpush_back[m[K(std::shared_ptr<DERIVEDFACTOR> factor) {
+      |                            [01;36m[K^~~~~~~~~[m[K
+[01m[K/usr/local/include/gtsam/inference/FactorGraph.h:147:28:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/usr/local/include/gtsam/inference/FactorGraph.h:242:14:[m[K [01;36m[Knote: [m[K  ‘[01m[Kboost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >[m[K’ is not derived from ‘[01m[Kstd::shared_ptr<_Tp>[m[K’
+  242 |     [01;36m[Kpush_back(factorOrContainer)[m[K;
+      |     [01;36m[K~~~~~~~~~^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/local/include/gtsam/inference/FactorGraph.h:164:28:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class DERIVEDFACTOR> gtsam::FactorGraph<FACTOR>::IsDerived<DERIVEDFACTOR> gtsam::FactorGraph<FACTOR>::push_back(const DERIVEDFACTOR&) [with DERIVEDFACTOR = DERIVEDFACTOR; FACTOR = gtsam::NonlinearFactor][m[K’
+  164 |   IsDerived<DERIVEDFACTOR> [01;36m[Kpush_back[m[K(const DERIVEDFACTOR& factor) {
+      |                            [01;36m[K^~~~~~~~~[m[K
+[01m[K/usr/local/include/gtsam/inference/FactorGraph.h:164:28:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+/usr/local/include/gtsam/inference/FactorGraph.h: In substitution of ‘[01m[Ktemplate<class FACTOR> template<class DERIVEDFACTOR> using IsDerived = typename std::enable_if<std::is_base_of<_Tp, _Up>::value>::type [with DERIVEDFACTOR = boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >; FACTOR = gtsam::NonlinearFactor][m[K’:
+[01m[K/usr/local/include/gtsam/inference/FactorGraph.h:164:28:[m[K   required by substitution of ‘[01m[Ktemplate<class DERIVEDFACTOR> gtsam::FactorGraph<gtsam::NonlinearFactor>::IsDerived<DERIVEDFACTOR> gtsam::FactorGraph<gtsam::NonlinearFactor>::push_back<DERIVEDFACTOR>(const DERIVEDFACTOR&) [with DERIVEDFACTOR = boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >][m[K’
+[01m[K/usr/local/include/gtsam/inference/FactorGraph.h:242:14:[m[K   required from ‘[01m[Kvoid gtsam::FactorGraph<FACTOR>::add(const FACTOR_OR_CONTAINER&) [with FACTOR_OR_CONTAINER = boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >; FACTOR = gtsam::NonlinearFactor][m[K’
+[01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp:89:12:[m[K   required from here
+[01m[K/usr/local/include/gtsam/inference/FactorGraph.h:74:9:[m[K [01;31m[Kerror: [m[Kno type named ‘[01m[Ktype[m[K’ in ‘[01m[Kstruct std::enable_if<false, void>[m[K’
+   74 |   using [01;31m[KIsDerived[m[K = typename std::enable_if<
+      |         [01;31m[K^~~~~~~~~[m[K
+/usr/local/include/gtsam/inference/FactorGraph.h: In instantiation of ‘[01m[Kvoid gtsam::FactorGraph<FACTOR>::add(const FACTOR_OR_CONTAINER&) [with FACTOR_OR_CONTAINER = boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >; FACTOR = gtsam::NonlinearFactor][m[K’:
+[01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp:89:12:[m[K   required from here
+[01m[K/usr/local/include/gtsam/inference/FactorGraph.h:205:35:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class ITERATOR> gtsam::FactorGraph<FACTOR>::HasDerivedElementType<ITERATOR> gtsam::FactorGraph<FACTOR>::push_back(ITERATOR, ITERATOR) [with ITERATOR = ITERATOR; FACTOR = gtsam::NonlinearFactor][m[K’
+  205 |   HasDerivedElementType<ITERATOR> [01;36m[Kpush_back[m[K(ITERATOR firstFactor,
+      |                                   [01;36m[K^~~~~~~~~[m[K
+[01m[K/usr/local/include/gtsam/inference/FactorGraph.h:205:35:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/usr/local/include/gtsam/inference/FactorGraph.h:242:14:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 1 provided
+  242 |     [01;36m[Kpush_back(factorOrContainer)[m[K;
+      |     [01;36m[K~~~~~~~~~^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/local/include/gtsam/inference/FactorGraph.h:212:33:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class ITERATOR> gtsam::FactorGraph<FACTOR>::HasDerivedValueType<ITERATOR> gtsam::FactorGraph<FACTOR>::push_back(ITERATOR, ITERATOR) [with ITERATOR = ITERATOR; FACTOR = gtsam::NonlinearFactor][m[K’
+  212 |   HasDerivedValueType<ITERATOR> [01;36m[Kpush_back[m[K(ITERATOR firstFactor,
+      |                                 [01;36m[K^~~~~~~~~[m[K
+[01m[K/usr/local/include/gtsam/inference/FactorGraph.h:212:33:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/usr/local/include/gtsam/inference/FactorGraph.h:242:14:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 1 provided
+  242 |     [01;36m[Kpush_back(factorOrContainer)[m[K;
+      |     [01;36m[K~~~~~~~~~^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/local/include/gtsam/inference/FactorGraph.h:226:36:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class CONTAINER> gtsam::FactorGraph<FACTOR>::HasDerivedElementType<ITERATOR> gtsam::FactorGraph<FACTOR>::push_back(const CONTAINER&) [with CONTAINER = CONTAINER; FACTOR = gtsam::NonlinearFactor][m[K’
+  226 |   HasDerivedElementType<CONTAINER> [01;36m[Kpush_back[m[K(const CONTAINER& container) {
+      |                                    [01;36m[K^~~~~~~~~[m[K
+[01m[K/usr/local/include/gtsam/inference/FactorGraph.h:226:36:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+/usr/local/include/gtsam/inference/FactorGraph.h: In substitution of ‘[01m[Ktemplate<class FACTOR> template<class T> using HasDerivedElementType = typename std::enable_if<std::is_base_of<FACTOR, typename T::value_type::element_type>::value>::type [with T = boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >; FACTOR = gtsam::NonlinearFactor][m[K’:
+[01m[K/usr/local/include/gtsam/inference/FactorGraph.h:226:36:[m[K   required by substitution of ‘[01m[Ktemplate<class CONTAINER> gtsam::FactorGraph<gtsam::NonlinearFactor>::HasDerivedElementType<T> gtsam::FactorGraph<gtsam::NonlinearFactor>::push_back<CONTAINER>(const CONTAINER&) [with CONTAINER = boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >][m[K’
+[01m[K/usr/local/include/gtsam/inference/FactorGraph.h:242:14:[m[K   required from ‘[01m[Kvoid gtsam::FactorGraph<FACTOR>::add(const FACTOR_OR_CONTAINER&) [with FACTOR_OR_CONTAINER = boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >; FACTOR = gtsam::NonlinearFactor][m[K’
+[01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp:89:12:[m[K   required from here
+[01m[K/usr/local/include/gtsam/inference/FactorGraph.h:84:9:[m[K [01;31m[Kerror: [m[Kno type named ‘[01m[Kvalue_type[m[K’ in ‘[01m[Kclass boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >[m[K’
+   84 |   using [01;31m[KHasDerivedElementType[m[K = typename std::enable_if<std::is_base_of<
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+/usr/local/include/gtsam/inference/FactorGraph.h: In instantiation of ‘[01m[Kvoid gtsam::FactorGraph<FACTOR>::add(const FACTOR_OR_CONTAINER&) [with FACTOR_OR_CONTAINER = boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >; FACTOR = gtsam::NonlinearFactor][m[K’:
+[01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp:89:12:[m[K   required from here
+[01m[K/usr/local/include/gtsam/inference/FactorGraph.h:232:34:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class CONTAINER> gtsam::FactorGraph<FACTOR>::HasDerivedValueType<ITERATOR> gtsam::FactorGraph<FACTOR>::push_back(const CONTAINER&) [with CONTAINER = CONTAINER; FACTOR = gtsam::NonlinearFactor][m[K’
+  232 |   HasDerivedValueType<CONTAINER> [01;36m[Kpush_back[m[K(const CONTAINER& container) {
+      |                                  [01;36m[K^~~~~~~~~[m[K
+[01m[K/usr/local/include/gtsam/inference/FactorGraph.h:232:34:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+/usr/local/include/gtsam/inference/FactorGraph.h: In substitution of ‘[01m[Ktemplate<class FACTOR> template<class T> using HasDerivedValueType = typename std::enable_if<std::is_base_of<FACTOR, typename T::value_type>::value>::type [with T = boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >; FACTOR = gtsam::NonlinearFactor][m[K’:
+[01m[K/usr/local/include/gtsam/inference/FactorGraph.h:232:34:[m[K   required by substitution of ‘[01m[Ktemplate<class CONTAINER> gtsam::FactorGraph<gtsam::NonlinearFactor>::HasDerivedValueType<T> gtsam::FactorGraph<gtsam::NonlinearFactor>::push_back<CONTAINER>(const CONTAINER&) [with CONTAINER = boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >][m[K’
+[01m[K/usr/local/include/gtsam/inference/FactorGraph.h:242:14:[m[K   required from ‘[01m[Kvoid gtsam::FactorGraph<FACTOR>::add(const FACTOR_OR_CONTAINER&) [with FACTOR_OR_CONTAINER = boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >; FACTOR = gtsam::NonlinearFactor][m[K’
+[01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp:89:12:[m[K   required from here
+[01m[K/usr/local/include/gtsam/inference/FactorGraph.h:79:9:[m[K [01;31m[Kerror: [m[Kno type named ‘[01m[Kvalue_type[m[K’ in ‘[01m[Kclass boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >[m[K’
+   79 |   using [01;31m[KHasDerivedValueType[m[K = typename std::enable_if<
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+/usr/local/include/gtsam/inference/FactorGraph.h: In instantiation of ‘[01m[Kvoid gtsam::FactorGraph<FACTOR>::add(const FACTOR_OR_CONTAINER&) [with FACTOR_OR_CONTAINER = boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >; FACTOR = gtsam::NonlinearFactor][m[K’:
+[01m[K/home/wang/Desktop/lidar/ros2_ws/src/direct_visual_lidar_calibration/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp:89:12:[m[K   required from here
+[01m[K/usr/local/include/gtsam/inference/FactorGraph.h:267:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class CLIQUE> typename std::enable_if<std::is_base_of<gtsam::FactorGraph<FACTOR>, typename CLIQUE::FactorGraphType>::value>::type gtsam::FactorGraph<FACTOR>::push_back(const gtsam::BayesTree<CLIQUE>&) [with CLIQUE = CLIQUE; FACTOR = gtsam::NonlinearFactor][m[K’
+  267 |   [01;36m[Kpush_back[m[K(const BayesTree<CLIQUE>& bayesTree) {
+      |   [01;36m[K^~~~~~~~~[m[K
+[01m[K/usr/local/include/gtsam/inference/FactorGraph.h:267:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/usr/local/include/gtsam/inference/FactorGraph.h:242:14:[m[K [01;36m[Knote: [m[K  ‘[01m[Kconst boost::shared_ptr<vlcal::IntegratedCT_GICPFactor_<vlcal::iVox, vlcal::Frame> >[m[K’ is not derived from ‘[01m[Kconst gtsam::BayesTree<CLIQUE>[m[K’
+  242 |     [01;36m[Kpush_back(factorOrContainer)[m[K;
+      |     [01;36m[K~~~~~~~~~^~~~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/direct_visual_lidar_calibration.dir/build.make:272: CMakeFiles/direct_visual_lidar_calibration.dir/src/vlcal/preprocess/dynamic_point_cloud_integrator.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+gmake[1]: *** [CMakeFiles/Makefile2:152: CMakeFiles/direct_visual_lidar_calibration.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

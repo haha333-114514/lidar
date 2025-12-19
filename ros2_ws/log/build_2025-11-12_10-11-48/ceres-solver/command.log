@@ -1,0 +1,3 @@
+Invoking command in '/home/wang/Desktop/lidar/ros2_ws/build/ceres-solver': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/wang/Desktop/lidar/ros2_ws/third_party/ceres-solver -DCMAKE_INSTALL_PREFIX=/home/wang/Desktop/lidar/ros2_ws/install/ceres-solver
+Invoked command in '/home/wang/Desktop/lidar/ros2_ws/build/ceres-solver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/wang/Desktop/lidar/ros2_ws/third_party/ceres-solver -DCMAKE_INSTALL_PREFIX=/home/wang/Desktop/lidar/ros2_ws/install/ceres-solver
+Invoking command in '/home/wang/Desktop/lidar/ros2_ws/build/ceres-solver': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/wang/Desktop/lidar/ros2_ws/build/ceres-solver -- -j24 -l24

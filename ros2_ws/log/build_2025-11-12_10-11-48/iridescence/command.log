@@ -1,0 +1,3 @@
+Invoking command in '/home/wang/Desktop/lidar/ros2_ws/build/iridescence': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/wang/Desktop/lidar/ros2_ws/third_party/iridescence -DCMAKE_INSTALL_PREFIX=/home/wang/Desktop/lidar/ros2_ws/install/iridescence
+Invoked command in '/home/wang/Desktop/lidar/ros2_ws/build/iridescence' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/wang/Desktop/lidar/ros2_ws/third_party/iridescence -DCMAKE_INSTALL_PREFIX=/home/wang/Desktop/lidar/ros2_ws/install/iridescence
+Invoking command in '/home/wang/Desktop/lidar/ros2_ws/build/iridescence': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/wang/Desktop/lidar/ros2_ws/build/iridescence -- -j24 -l24

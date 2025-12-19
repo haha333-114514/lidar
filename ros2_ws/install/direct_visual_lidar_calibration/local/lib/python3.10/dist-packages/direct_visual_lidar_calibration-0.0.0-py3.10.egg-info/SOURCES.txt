@@ -1,0 +1,6 @@
+setup.py
+direct_visual_lidar_calibration/__init__.py
+direct_visual_lidar_calibration.egg-info/PKG-INFO
+direct_visual_lidar_calibration.egg-info/SOURCES.txt
+direct_visual_lidar_calibration.egg-info/dependency_links.txt
+direct_visual_lidar_calibration.egg-info/top_level.txt
